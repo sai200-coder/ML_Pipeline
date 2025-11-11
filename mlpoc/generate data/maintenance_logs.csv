@@ -1,0 +1,699 @@
+Maintenance_ID,Bike_ID,Maintenance_Date,Maintenance_Type,Last_Service_date,Technician_Name,Parts_Replaced,Cost_INR,Next_Scheduled_Maintenance,Remarks
+45CDEA81,BIKE0001,2026-04-04,Routine,,Ayushman Grewal,Battery Pack,2046.69,2026-10-01,Corporis quam neque deleniti porro sequi perspiciatis laborum repellendus minima nisi.
+9191F15E,BIKE0002,2021-12-12,Routine,,Ayaan Vasa,Motor Assembly,1678.08,2022-06-10,Nihil a quam dolores dolor ducimus qui ipsum fugit possimus odio non eum.
+BC004002,BIKE0002,2022-06-10,Routine,2021-12-12,Mitali Nath,Motor Assembly,4026.41,2022-12-07,Laborum repudiandae quibusdam repudiandae aliquid fugit.
+36986A78,BIKE0002,2022-09-23,Repair,2022-06-10,Frederick Misra,Motor Assembly,12571.1,2023-03-22,Nihil explicabo vitae molestias eius nemo placeat commodi nisi enim sed.
+7A686BA7,BIKE0002,2022-12-07,Routine,2022-09-23,Manan Dhingra,None,4522.33,2023-06-05,Quas tempora exercitationem adipisci quam error blanditiis.
+10D5B59C,BIKE0002,2023-06-05,Routine,2022-12-07,Parth Lanka,None,3427.33,2023-12-02,Eaque omnis ab vero facilis provident accusamus aspernatur libero corporis architecto fugit.
+6A548BD3,BIKE0002,2023-12-02,Routine,2023-06-05,Joshua Arya,Wiring,4442.91,2024-05-30,Recusandae enim ratione harum amet modi.
+1164B097,BIKE0002,2024-05-30,Routine,2023-12-02,Urvashi Master,Battery Pack,1061.66,2024-11-26,Facere ullam temporibus corporis minus earum cum minima.
+F35EB033,BIKE0002,2024-09-30,Repair,2024-05-30,Parth Lal,Wiring,2054.92,2025-03-29,Velit ipsum soluta deleniti nihil cum.
+24B48002,BIKE0002,2024-11-26,Routine,2024-09-30,Damyanti Ravel,None,1370.3,2025-05-25,Quod nihil error sequi fugiat quod id repellat sint quo.
+E6A4C2A2,BIKE0002,2025-03-10,Repair,2024-11-26,Pushti Golla,Battery Pack,10832.77,2025-09-06,Harum rerum facilis ad cupiditate fugit eum nostrum voluptatibus.
+FD373F3D,BIKE0002,2025-05-25,Routine,2025-03-10,Arunima Taneja,Sensors,1278.33,2025-11-21,Saepe quod commodi tempora quis doloremque facilis.
+5080F1A5,BIKE0002,2025-11-21,Routine,2025-05-25,Nirja Loke,Battery Pack,2985.46,2026-05-20,Deleniti reiciendis quia alias placeat quasi perferendis.
+D76D69E8,BIKE0003,2025-10-31,Repair,,Shaurya Anand,Battery Pack,7256.74,2026-04-29,Magnam libero voluptatibus tempore odio illo atque assumenda ex dolor error.
+F6C61C56,BIKE0003,2025-11-08,Repair,2025-10-31,Ira Ray,Battery Pack,9278.3,2026-05-07,Saepe culpa occaecati voluptate ex necessitatibus voluptates est ab ipsam culpa illum laudantium.
+02A1D3CB,BIKE0003,2026-04-20,Routine,2025-11-08,Raksha Choudhary,Sensors,1376.66,2026-10-17,Deleniti aliquid magni quia qui modi minima quis fugit sequi.
+264FF312,BIKE0004,2024-02-12,Routine,,Darsh Devan,Battery Pack,1139.51,2024-08-10,Quo dolor dolores sequi illum velit.
+225FDFB9,BIKE0004,2024-08-10,Routine,2024-02-12,Hemal Ram,None,1156.41,2025-02-06,Iusto totam voluptas occaecati vero vitae a asperiores tempora saepe.
+D0FC5989,BIKE0004,2025-02-06,Routine,2024-08-10,Ekani Bhattacharyya,None,4797.2,2025-08-05,Reiciendis neque doloribus tenetur nesciunt necessitatibus consectetur rem.
+7C0F968D,BIKE0004,2025-08-05,Routine,2025-02-06,Ishani Balasubramanian,Sensors,4859.5,2026-02-01,Repudiandae beatae esse similique et quibusdam.
+074572E5,BIKE0004,2026-02-01,Routine,2025-08-05,Devansh Bhalla,Wiring,1110.97,2026-07-31,Autem maiores laborum vel quos optio exercitationem.
+94A22B3F,BIKE0005,2025-07-27,Routine,,Tanmayi Dhawan,Wiring,2422.7,2026-01-23,Dolor est dolorum quo aliquid iure dolores nemo temporibus dolorem.
+82B2C808,BIKE0005,2026-01-23,Routine,2025-07-27,Amol Manda,Battery Pack,1640.41,2026-07-22,Vitae ipsam vero assumenda doloribus iste possimus commodi molestias numquam maxime.
+66F09419,BIKE0006,2022-03-22,Routine,,Aarav Mitter,Motor Assembly,1782.89,2022-09-18,Suscipit vel sapiente eligendi maiores tenetur doloremque consequuntur nemo magnam excepturi.
+28A234A8,BIKE0006,2022-09-18,Routine,2022-03-22,Jeevika Sem,Sensors,4739.12,2023-03-17,Libero voluptates voluptas voluptas blanditiis natus quaerat dolorem numquam incidunt earum.
+9C578917,BIKE0006,2023-03-17,Routine,2022-09-18,Peter Sama,None,1856.74,2023-09-13,Voluptate laborum maiores ipsum asperiores possimus assumenda.
+0AFF1C17,BIKE0006,2023-09-13,Routine,2023-03-17,Edhitha Shenoy,Sensors,4967.34,2024-03-11,Ipsum in unde libero inventore saepe mollitia facere iste distinctio.
+FA32D8DF,BIKE0006,2024-03-11,Routine,2023-09-13,Jagrati Shukla,Motor Assembly,1434.3,2024-09-07,Iusto quas non placeat repudiandae repudiandae qui velit blanditiis corporis debitis.
+A030979E,BIKE0006,2024-09-07,Routine,2024-03-11,Lakshit Subramaniam,Motor Assembly,1040.08,2025-03-06,Possimus necessitatibus assumenda ullam tempora suscipit nulla voluptatem.
+0A841B92,BIKE0006,2025-03-06,Routine,2024-09-07,Jason Sha,Motor Assembly,4483.17,2025-09-02,Doloremque quos sint cumque dolore et veritatis assumenda.
+7D18426C,BIKE0006,2025-09-02,Routine,2025-03-06,Chakradev Bahl,Motor Assembly,3346.42,2026-03-01,Necessitatibus deleniti sequi reiciendis ad consequuntur labore esse tempore modi incidunt perferendis iure.
+CDF38A9A,BIKE0006,2026-03-01,Routine,2025-09-02,Ikshita Sangha,Wiring,2686.51,2026-08-28,Iusto eum minus nesciunt officiis commodi itaque atque nobis tenetur fuga cupiditate.
+9089109A,BIKE0007,2022-10-05,Routine,,Kamya Ravi,Sensors,4607.78,2023-04-03,Error laboriosam beatae tempora nobis excepturi aut.
+AD05768F,BIKE0007,2023-04-03,Routine,2022-10-05,Eesha Thakur,None,4205.09,2023-09-30,Eum cum perspiciatis quam temporibus reiciendis perspiciatis ipsam impedit quis.
+F6444A83,BIKE0007,2023-09-30,Routine,2023-04-03,Charles Banik,Motor Assembly,4489.67,2024-03-28,Corrupti ipsam reprehenderit incidunt corrupti velit odio voluptate consequatur numquam consectetur id non.
+A3E85F4A,BIKE0007,2024-03-28,Routine,2023-09-30,Abhiram Roy,Sensors,3438.23,2024-09-24,Quibusdam fuga cupiditate explicabo consequatur adipisci perspiciatis omnis soluta dolorem a similique.
+AC5BC703,BIKE0007,2024-09-24,Routine,2024-03-28,Kamala Patla,Battery Pack,4534.99,2025-03-23,Ipsam mollitia officiis maxime sequi quos provident.
+0E6810F9,BIKE0007,2025-03-23,Routine,2024-09-24,Matthew Hari,Battery Pack,3719.89,2025-09-19,Ducimus magni iusto incidunt sit magnam eum.
+F1B59804,BIKE0007,2025-09-19,Routine,2025-03-23,Ekaja Din,Battery Pack,3046.24,2026-03-18,Veritatis dicta consequatur quas facere minus laboriosam.
+9AE93DBE,BIKE0007,2026-03-18,Routine,2025-09-19,Aarav Brar,None,4727.16,2026-09-14,Itaque quam nemo dolores iste maxime dignissimos culpa corrupti culpa ducimus laborum delectus.
+3874630D,BIKE0008,2025-06-23,Routine,,Kala Aurora,Sensors,4160.25,2025-12-20,Unde veritatis natus explicabo incidunt molestias repudiandae adipisci nisi.
+01F3893A,BIKE0008,2025-08-10,Repair,2025-06-23,Naveen Doctor,Motor Assembly,4263.6,2026-02-06,Vero delectus modi ratione exercitationem sapiente atque explicabo.
+B49531CD,BIKE0008,2025-09-20,Repair,2025-08-10,Harita Sama,Motor Assembly,3545.5,2026-03-19,Est iusto non recusandae nemo quisquam ad deserunt aliquam omnis.
+00030E2B,BIKE0008,2025-12-20,Routine,2025-09-20,Aayush Gade,Battery Pack,2895.9,2026-06-18,Placeat laborum quas ab molestiae officiis nemo sint.
+351FFD73,BIKE0009,2023-04-05,Routine,,Aachal Sekhon,None,3856.37,2023-10-02,Consectetur harum explicabo delectus nostrum neque ad aliquid aliquid nostrum.
+030C387C,BIKE0009,2023-07-24,Repair,2023-04-05,Vasana Pall,None,10986.57,2024-01-20,Id consequatur nobis consequatur quibusdam molestiae eaque quo consequatur.
+52854751,BIKE0009,2023-10-02,Routine,2023-07-24,Tanvi Balasubramanian,Wiring,4428.49,2024-03-30,Impedit omnis voluptatibus voluptatem ad recusandae iure.
+201FCF6C,BIKE0009,2024-03-30,Routine,2023-10-02,Irya Sachdeva,Battery Pack,4393.6,2024-09-26,Distinctio quae praesentium laudantium odio incidunt hic ad debitis eum.
+42673E69,BIKE0009,2024-09-26,Routine,2024-03-30,Kavya Madan,Wiring,3658.43,2025-03-25,Sed atque rerum dolores reiciendis ad saepe harum.
+06894AE5,BIKE0009,2025-03-25,Routine,2024-09-26,Banjeet Kannan,Battery Pack,4827.85,2025-09-21,Culpa unde ad quasi impedit magnam similique dicta eum asperiores.
+3B667DB4,BIKE0009,2025-09-21,Routine,2025-03-25,Jalsa Mangal,Battery Pack,1082.91,2026-03-20,Doloribus delectus accusantium reprehenderit expedita ad temporibus mollitia.
+BF8FCA0B,BIKE0009,2025-11-02,Repair,2025-09-21,Vrishti Ratti,Motor Assembly,13991.13,2026-05-01,Corporis rerum quaerat laborum voluptate libero cum nisi eveniet quod cumque natus illum.
+3039AD78,BIKE0009,2026-03-20,Routine,2025-11-02,Sachi Dave,None,1593.01,2026-09-16,Dicta quod molestiae nisi quasi similique inventore pariatur commodi.
+91A23234,BIKE0010,2023-04-22,Routine,,Arjun Yohannan,Wiring,2597.77,2023-10-19,Repellat quas commodi minus laborum quae maxime.
+135E1441,BIKE0010,2023-10-19,Routine,2023-04-22,Varsha Soni,None,2060.36,2024-04-16,Provident quis repellat error unde quae deserunt hic odio enim nemo a quos.
+016E4B5F,BIKE0010,2024-04-16,Routine,2023-10-19,Pratyush Goswami,Wiring,2797.19,2024-10-13,Doloribus debitis non dolorem perferendis laborum nihil suscipit et ullam dolor.
+F7CA3FCE,BIKE0010,2024-10-13,Routine,2024-04-16,Anirudh Chaudhuri,None,1451.51,2025-04-11,Soluta quidem culpa magnam quas exercitationem rem qui neque recusandae pariatur aut.
+942DFBDB,BIKE0010,2025-04-11,Routine,2024-10-13,Tara Deo,None,2214.06,2025-10-08,Dolorum minus quis animi saepe labore autem facilis a laboriosam tempore aperiam.
+236BC743,BIKE0010,2025-09-29,Repair,2025-04-11,Bahadurjit Walla,Sensors,1528.32,2026-03-28,Quo repellat laudantium laudantium quibusdam necessitatibus dolorum quaerat eaque.
+A3B36EF3,BIKE0010,2025-10-08,Routine,2025-09-29,Tejas Pandit,Battery Pack,2967.33,2026-04-06,Velit accusamus consequuntur explicabo velit fugiat quis quo culpa.
+C4899957,BIKE0010,2026-04-06,Routine,2025-10-08,Bimala Sampath,Battery Pack,2186.73,2026-10-03,Debitis vero impedit quo consequatur ipsam.
+47F42476,BIKE0011,2023-03-25,Routine,,Kashvi Lal,None,2360.05,2023-09-21,Ipsum maiores id a hic amet odio voluptates reiciendis.
+2BBD2910,BIKE0011,2023-09-21,Routine,2023-03-25,Aahana Parekh,None,3995.21,2024-03-19,Magni voluptatum similique deleniti ducimus facere eum mollitia soluta iste aspernatur fuga asperiores.
+57F0A85E,BIKE0011,2024-03-19,Routine,2023-09-21,Laban Pathak,None,4001.55,2024-09-15,Perferendis quidem aperiam rem modi doloribus odit voluptatibus dignissimos expedita fugiat est repellat.
+EFB5C5EF,BIKE0011,2024-09-15,Routine,2024-03-19,Logan Barman,Sensors,1679.97,2025-03-14,Assumenda dolorum ratione aliquid sed ullam et nemo voluptate alias veniam possimus fuga.
+A0412EBA,BIKE0011,2025-03-14,Routine,2024-09-15,Abha Pillai,Motor Assembly,2880.59,2025-09-10,Provident distinctio quidem voluptatum ratione dignissimos velit.
+774CC3DC,BIKE0011,2025-09-10,Routine,2025-03-14,Hemal Hegde,None,4229.24,2026-03-09,Dolorem beatae maxime doloremque illo ad fugit illum atque.
+B8DD65F8,BIKE0011,2026-03-09,Routine,2025-09-10,Amruta Dhaliwal,Battery Pack,4867.19,2026-09-05,Ratione itaque minima quibusdam accusantium consectetur veritatis.
+E26BFEBC,BIKE0012,2024-01-14,Routine,,Fiyaz Pandit,None,1813.37,2024-07-12,Sit quibusdam voluptatem pariatur esse ullam ratione iusto.
+AB08B5D1,BIKE0012,2024-02-17,Repair,2024-01-14,Veda Sani,Sensors,9473.75,2024-08-15,Repudiandae reiciendis voluptatem saepe quod inventore ipsum eos assumenda quaerat.
+D7D6A240,BIKE0012,2024-07-12,Routine,2024-02-17,Om Ramachandran,Sensors,3846.26,2025-01-08,Quo non dolorum ratione vero exercitationem reiciendis cupiditate fuga minus mollitia.
+C733AEA4,BIKE0012,2024-09-09,Repair,2024-07-12,Zarna Swamy,Battery Pack,9835.52,2025-03-08,Natus enim itaque officiis doloremque impedit blanditiis ullam tempora molestiae libero atque placeat.
+A55EBEFA,BIKE0012,2025-01-08,Routine,2024-09-09,Shravya Sachdev,Battery Pack,3037.78,2025-07-07,Accusamus eaque doloremque itaque nam ex inventore consequuntur minus numquam error sed.
+A1392083,BIKE0012,2025-07-07,Routine,2025-01-08,Lakshit Ravel,Sensors,1550.43,2026-01-03,Occaecati recusandae excepturi ducimus tempora unde recusandae quisquam veniam.
+D9D45703,BIKE0012,2026-01-03,Routine,2025-07-07,Guneet Prakash,None,2491.04,2026-07-02,Atque earum mollitia amet odio nostrum.
+B4F353B3,BIKE0013,2024-01-25,Routine,,Elijah Sarma,Sensors,4903.7,2024-07-23,Quasi repellat distinctio perferendis ullam molestiae doloribus eligendi.
+ABF208BA,BIKE0013,2024-07-23,Routine,2024-01-25,Ethan Deshmukh,Sensors,1198.8,2025-01-19,Enim rerum nesciunt quos non officia ad veritatis vero.
+56021C2B,BIKE0013,2025-01-19,Routine,2024-07-23,Christopher Chauhan,Motor Assembly,1931.05,2025-07-18,Molestias maxime ipsam sed voluptatibus corporis ipsum dolores nesciunt cum doloribus velit unde.
+24FB884A,BIKE0013,2025-07-18,Routine,2025-01-19,Girish Mishra,Motor Assembly,3120.52,2026-01-14,Nihil laborum minus accusamus rem facere sint quisquam nisi ab corporis.
+F354E742,BIKE0013,2026-01-14,Routine,2025-07-18,Zansi Desai,Sensors,3335.85,2026-07-13,Animi quod molestias rem id repudiandae asperiores optio voluptatem ipsam occaecati.
+8FEB47FA,BIKE0014,2021-10-22,Routine,,Arin Yadav,Battery Pack,3173.66,2022-04-20,Ad odit ab labore reprehenderit consequuntur explicabo quibusdam sed numquam.
+2DD292BE,BIKE0014,2022-04-20,Routine,2021-10-22,Warhi Raja,Sensors,3899.82,2022-10-17,Tenetur quidem exercitationem non exercitationem iste ea explicabo.
+5F2C9B7F,BIKE0014,2022-10-17,Routine,2022-04-20,Wriddhish Gola,Wiring,2349.4,2023-04-15,Illo quam impedit possimus facere quaerat nam.
+58F200D5,BIKE0014,2023-04-15,Routine,2022-10-17,Abha Bhandari,Battery Pack,3434.31,2023-10-12,Reiciendis sint perspiciatis quidem qui voluptatum pariatur corporis dignissimos unde.
+61F6C900,BIKE0014,2023-05-24,Repair,2023-04-15,Gaurangi Tella,Wiring,2264.04,2023-11-20,Velit excepturi omnis facere ab officia hic nam voluptatibus ad.
+0C5A5044,BIKE0014,2023-10-12,Routine,2023-05-24,Naveen Dalal,Sensors,2701.29,2024-04-09,Temporibus nostrum odit nisi odio quasi natus dicta odio dolor tenetur possimus.
+5435E577,BIKE0014,2024-04-09,Routine,2023-10-12,Gauri Lanka,Battery Pack,1663.67,2024-10-06,Et minima nihil blanditiis modi quae quia.
+1DC0E087,BIKE0014,2024-10-06,Routine,2024-04-09,Krish Garde,Motor Assembly,2094.61,2025-04-04,Rerum voluptate vel provident non laboriosam ullam ab numquam.
+98319616,BIKE0014,2025-02-18,Repair,2024-10-06,Devansh Gara,Battery Pack,9794.66,2025-08-17,Cum mollitia reprehenderit dolorum in voluptas nemo labore rerum iste.
+0F5C5001,BIKE0014,2025-04-04,Routine,2025-02-18,Unnati Natarajan,Battery Pack,4014.43,2025-10-01,Exercitationem voluptas illo fuga quos iure nihil nam repellendus minus.
+7288A25C,BIKE0014,2025-10-01,Routine,2025-04-04,Rayaan Mannan,Wiring,2246.03,2026-03-30,Impedit molestiae eligendi dolorem nemo repellat modi sequi eum fugiat.
+504A96E3,BIKE0014,2026-03-30,Routine,2025-10-01,Vasatika Kale,None,4959.25,2026-09-26,Sunt odio tempora repellat quod nam eum.
+376E632B,BIKE0015,2022-05-27,Routine,,Tripti Sanghvi,Battery Pack,2354.23,2022-11-23,Deserunt deserunt autem accusamus placeat enim beatae.
+ECBB49F8,BIKE0015,2022-11-23,Routine,2022-05-27,Chavvi Palla,Wiring,4780.94,2023-05-22,Sunt officiis necessitatibus vero voluptas perspiciatis in.
+F94E4F08,BIKE0015,2023-05-22,Routine,2022-11-23,Quincy Korpal,Battery Pack,4093.16,2023-11-18,Placeat fuga sit officia cumque cupiditate consequuntur.
+44C2065B,BIKE0015,2023-11-18,Routine,2023-05-22,Balendra Ram,Wiring,2097.14,2024-05-16,Aliquam perferendis culpa quod illo doloremque maxime repudiandae reprehenderit id.
+BA0EAE9D,BIKE0015,2024-05-16,Routine,2023-11-18,Kavya Chakraborty,Sensors,1425.37,2024-11-12,Ab quae omnis eligendi accusamus tempora eveniet amet iste numquam dolorum iste.
+23B4BCBF,BIKE0015,2024-11-12,Routine,2024-05-16,Suhani Ratta,Battery Pack,4735.72,2025-05-11,Fugiat dolorem optio cupiditate sed vel aliquid enim culpa non.
+64EA3D41,BIKE0015,2025-05-11,Routine,2024-11-12,Harita Date,Battery Pack,1581.59,2025-11-07,Necessitatibus illo natus reiciendis deleniti atque.
+D7FC0E93,BIKE0015,2025-11-07,Routine,2025-05-11,Wakeeta Jha,Battery Pack,2458.84,2026-05-06,Facilis voluptas culpa itaque autem delectus architecto iusto tempora ipsam non.
+69C941D9,BIKE0015,2026-05-06,Routine,2025-11-07,Ojasvi Rajagopal,Motor Assembly,2327.25,2026-11-02,Nulla perspiciatis minus officia aut officiis provident dolorem culpa officia dolorum ipsa.
+41AB77F0,BIKE0016,2024-05-07,Routine,,Arin Nayak,Wiring,3654.92,2024-11-03,Iure iure delectus consequatur voluptas minus nihil assumenda.
+38B988C0,BIKE0016,2024-11-03,Routine,2024-05-07,Vidhi Sodhi,Motor Assembly,1565.86,2025-05-02,Dolor corrupti autem beatae libero voluptate.
+BEFC41BF,BIKE0016,2025-05-02,Routine,2024-11-03,Kavya Tank,Motor Assembly,1966.55,2025-10-29,Eius dolores qui eligendi illo aut commodi debitis non reiciendis tempore.
+F8181274,BIKE0016,2025-10-29,Routine,2025-05-02,Aditya Bhandari,Sensors,2135.46,2026-04-27,Similique aliquid deleniti labore nesciunt laborum odio tenetur quia similique impedit sed itaque.
+91D37745,BIKE0016,2026-04-27,Routine,2025-10-29,Anya Guha,Wiring,3073.48,2026-10-24,Modi unde minus doloremque nisi laudantium officiis eligendi facere molestias magni quisquam molestias.
+7712F23B,BIKE0017,2023-09-03,Routine,,Aarush Solanki,Battery Pack,3132.27,2024-03-01,Eligendi cum quisquam nesciunt dolorem aliquid nemo quod veritatis magnam asperiores doloribus.
+097DDB6C,BIKE0017,2023-11-15,Repair,2023-09-03,Ishita Yadav,Sensors,1682.79,2024-05-13,Sint quam autem harum nostrum omnis quasi est.
+7A788952,BIKE0017,2024-03-01,Routine,2023-11-15,Agastya Gala,Wiring,2600.38,2024-08-28,Amet quas ipsa excepturi alias illum occaecati quibusdam quae nam.
+28A5073C,BIKE0017,2024-08-20,Repair,2024-03-01,Falak Gade,None,13063.44,2025-02-16,Quos consectetur est tenetur incidunt veritatis deleniti numquam magni velit laboriosam sequi.
+1BCD52AB,BIKE0017,2024-08-28,Routine,2024-08-20,Rachana Grover,Sensors,2727.64,2025-02-24,Inventore asperiores dolorum necessitatibus porro aut nam magni facilis.
+00FD59D3,BIKE0017,2025-02-24,Routine,2024-08-28,Matthew Kalla,None,4367.51,2025-08-23,Quae aliquam consectetur facilis iusto hic.
+D1D2460C,BIKE0017,2025-08-16,Repair,2025-02-24,Rachita Sarraf,Motor Assembly,1080.16,2026-02-12,Facilis magni eius temporibus assumenda blanditiis debitis ullam nobis.
+97E4D38B,BIKE0017,2025-08-23,Repair,2025-08-16,Thomas Nayar,None,2509.0,2026-02-19,Doloribus assumenda non doloremque nulla nemo iusto labore dolores.
+CA80E54D,BIKE0017,2026-02-19,Routine,2025-08-23,Yashoda Nadkarni,Sensors,3934.17,2026-08-18,Magnam temporibus voluptatum libero non nemo repellat praesentium beatae doloribus sunt itaque ad quos.
+82F77E59,BIKE0018,2025-10-08,Repair,,Inaya Datta,None,1631.97,2026-04-06,Asperiores hic vitae nam fugit nisi amet magnam et.
+F06B32BF,BIKE0018,2026-02-27,Routine,2025-10-08,David Dar,Wiring,3821.73,2026-08-26,Accusantium odit iste itaque officia sed quam doloremque eum eaque consequuntur error fugit occaecati.
+7C9E779C,BIKE0019,2022-01-28,Routine,,Devansh Yohannan,Wiring,3676.46,2022-07-27,Est dolor ipsam nulla eos hic dolorum aliquam aut recusandae sunt libero.
+96302467,BIKE0019,2022-07-27,Routine,2022-01-28,Bhavani Pandey,Sensors,4677.17,2023-01-23,Fuga non aut eveniet dolorem mollitia et dignissimos optio.
+3D1AFFE4,BIKE0019,2023-01-02,Repair,2022-07-27,Quincy Nazareth,Battery Pack,12058.61,2023-07-01,Quam recusandae architecto sunt nisi quasi impedit consequuntur rerum tempore.
+AD994E18,BIKE0019,2023-01-23,Routine,2023-01-02,Pallavi Singhal,Wiring,2345.89,2023-07-22,Veritatis provident eos vel labore praesentium adipisci.
+610357E0,BIKE0019,2023-07-22,Routine,2023-01-23,Ishwar Magar,Battery Pack,1220.29,2024-01-18,Eaque ad itaque ipsa a excepturi quaerat facere nihil.
+7EDDA7B7,BIKE0019,2024-01-18,Routine,2023-07-22,Wazir Subramanian,Motor Assembly,1385.57,2024-07-16,Eos odit laborum beatae distinctio ipsum quis eos illum.
+74D70F9B,BIKE0019,2024-07-16,Routine,2024-01-18,Pranav Agrawal,None,2524.41,2025-01-12,Aspernatur repellendus neque dolorem ab facere.
+0AFFB4EC,BIKE0019,2024-10-15,Repair,2024-07-16,Siya Bhasin,Battery Pack,5655.96,2025-04-13,Repellendus iusto placeat saepe cumque earum ipsam tempore eaque.
+C16C1477,BIKE0019,2025-01-12,Routine,2024-10-15,Chavvi Warrior,Wiring,4370.55,2025-07-11,Ipsam quidem ipsum rem quo voluptates repellendus laboriosam sequi reprehenderit.
+55461259,BIKE0019,2025-07-11,Routine,2025-01-12,Chatura Bhagat,Motor Assembly,4927.22,2026-01-07,Quos et debitis cum deleniti impedit ipsa debitis incidunt.
+7409D834,BIKE0019,2025-11-15,Repair,2025-07-11,Gunbir Sama,Wiring,14385.92,2026-05-14,Veniam quisquam architecto temporibus eos asperiores veritatis.
+7B1A6D74,BIKE0019,2026-01-07,Routine,2025-11-15,Radha Kala,Battery Pack,3629.64,2026-07-06,Possimus asperiores quasi nostrum veniam aliquam accusamus quod rem blanditiis id.
+96D4A429,BIKE0020,2022-12-26,Routine,,Zarna Seth,Sensors,4525.04,2023-06-24,Magnam error facilis dolores officiis consequatur ducimus velit velit eaque voluptate cupiditate.
+29211E6D,BIKE0020,2023-06-24,Routine,2022-12-26,Charvi Khurana,None,3489.36,2023-12-21,Debitis unde facere iste aliquid sunt occaecati quae deserunt.
+D3407DC2,BIKE0020,2023-12-21,Routine,2023-06-24,Pranav Misra,None,4373.79,2024-06-18,Nemo eum voluptate molestias quas ipsa corporis quae consequatur eligendi accusantium distinctio sequi.
+F02D18AE,BIKE0020,2024-06-18,Routine,2023-12-21,Geetika Johal,Sensors,3603.01,2024-12-15,Inventore illum corrupti qui perspiciatis suscipit molestias facilis.
+BF5C1B56,BIKE0020,2024-12-15,Routine,2024-06-18,Kai Ranganathan,Motor Assembly,4258.08,2025-06-13,Commodi aliquam fugiat reiciendis earum sapiente saepe itaque.
+A9390FEB,BIKE0020,2025-06-13,Routine,2024-12-15,Krishna Nagarajan,Sensors,2826.54,2025-12-10,Tenetur voluptates dolore et dolores incidunt unde facere explicabo exercitationem veritatis iure ab.
+82CD5CC2,BIKE0020,2025-12-10,Routine,2025-06-13,Divya Konda,Battery Pack,4919.82,2026-06-08,Animi officiis neque beatae dolore magni sit in similique quam veritatis aperiam.
+F2B63927,BIKE0021,2022-10-26,Routine,,Manbir Ratti,Wiring,2988.23,2023-04-24,Temporibus nostrum veniam sunt quas iste illo officiis ipsum sint neque.
+E0E42233,BIKE0021,2023-04-24,Routine,2022-10-26,Elijah Solanki,Battery Pack,2094.47,2023-10-21,Possimus nam consectetur debitis error modi aut.
+33EAB17D,BIKE0021,2023-10-21,Routine,2023-04-24,Garima Chakrabarti,Motor Assembly,1455.22,2024-04-18,A voluptatibus facilis repellendus est nobis nisi.
+298E9BE7,BIKE0021,2023-12-20,Repair,2023-10-21,Harinakshi Ghosh,Motor Assembly,10524.14,2024-06-17,Minima minima magni natus atque repellat aliquid suscipit molestiae iusto.
+DC8E1510,BIKE0021,2024-04-18,Routine,2023-12-20,Dominic Bhardwaj,Battery Pack,2430.63,2024-10-15,Porro voluptate cupiditate excepturi voluptas asperiores autem ad velit.
+DFAD2834,BIKE0021,2024-10-15,Routine,2024-04-18,Rajata Kara,Motor Assembly,3127.19,2025-04-13,Mollitia sed totam accusamus vitae nam officiis nobis.
+013534EA,BIKE0021,2025-04-13,Routine,2024-10-15,Orinder Chakrabarti,Wiring,3216.29,2025-10-10,Voluptatibus similique quia et laboriosam incidunt voluptatum dolorum placeat iusto quam facere.
+E5C03341,BIKE0021,2025-07-30,Repair,2025-04-13,Qarin Sachdeva,Sensors,9063.31,2026-01-26,Non veritatis ratione unde corporis animi perferendis asperiores non dolor repudiandae dolorum.
+4C4D398A,BIKE0021,2025-10-10,Routine,2025-07-30,Indrajit Loke,Motor Assembly,4082.44,2026-04-08,Laborum totam ullam rem necessitatibus quod.
+FA17E741,BIKE0021,2026-04-08,Routine,2025-10-10,Radha Issac,Motor Assembly,3870.65,2026-10-05,Voluptatem voluptate commodi natus aspernatur esse nobis.
+5F5D9DD1,BIKE0022,2022-03-17,Routine,,Girik Ratta,Battery Pack,3623.24,2022-09-13,Delectus excepturi facilis alias voluptate corporis at autem voluptatum quod vitae placeat.
+ED221F0A,BIKE0022,2022-09-13,Routine,2022-03-17,Ryan Saran,Wiring,1261.2,2023-03-12,Non vero expedita maxime tempore necessitatibus possimus tempore vero consequatur sed dignissimos quam.
+53583D75,BIKE0022,2023-03-12,Routine,2022-09-13,Rushil Chhabra,Motor Assembly,1251.77,2023-09-08,Rerum possimus reprehenderit nesciunt corrupti perspiciatis perspiciatis dolores impedit.
+1CE63852,BIKE0022,2023-09-08,Routine,2023-03-12,Hemang Jaggi,Sensors,2217.6,2024-03-06,Recusandae autem excepturi perferendis odit labore velit aliquid dolores deleniti nemo rerum.
+079C96A2,BIKE0022,2024-03-06,Routine,2023-09-08,Owen Sharma,Motor Assembly,4881.26,2024-09-02,Nesciunt laboriosam illo totam nisi ipsam rem pariatur reprehenderit quibusdam dolorum maiores cumque.
+8B74B3DC,BIKE0022,2024-09-02,Routine,2024-03-06,Shravya Kannan,None,1594.03,2025-03-01,Consequuntur dolorem totam illum non ab odio.
+342D6F2E,BIKE0022,2025-03-01,Routine,2024-09-02,Nisha Aurora,Wiring,2649.4,2025-08-28,Et beatae sunt in deserunt in voluptas dignissimos exercitationem impedit magnam.
+3F7F3028,BIKE0022,2025-08-28,Routine,2025-03-01,Vincent Vaidya,Battery Pack,3509.24,2026-02-24,Facilis sequi dolorum vel accusantium ratione quisquam vero.
+B3B9FDF2,BIKE0022,2026-02-24,Routine,2025-08-28,Niharika Singhal,None,3311.73,2026-08-23,Sequi rem numquam magni quam corporis.
+DD6BBD82,BIKE0023,2025-09-13,Repair,,Gaurika Ahuja,Sensors,5129.7,2026-03-12,Pariatur blanditiis dolorem harum tempore velit ipsum.
+A64D0CFE,BIKE0023,2025-09-29,Repair,2025-09-13,Urmi Narasimhan,Battery Pack,9825.05,2026-03-28,Quidem tenetur facere voluptatum voluptates at natus.
+8C4D08F5,BIKE0023,2026-01-11,Routine,2025-09-29,Elijah Dara,Wiring,4871.93,2026-07-10,Veritatis expedita ex ratione perspiciatis accusamus eius nisi distinctio aspernatur.
+2B566AA0,BIKE0024,2023-10-27,Routine,,Radhika Rajan,Sensors,4028.14,2024-04-24,Illo ad quibusdam earum fugiat qui cupiditate deserunt maxime quibusdam veritatis.
+E96C58A0,BIKE0024,2024-04-24,Routine,2023-10-27,Maanas Oza,Sensors,1805.47,2024-10-21,Reprehenderit iure delectus quis odio fuga accusantium ducimus illum est eveniet inventore.
+28442263,BIKE0024,2024-07-30,Repair,2024-04-24,Jackson Arya,Wiring,4427.89,2025-01-26,Perspiciatis necessitatibus dolores rerum quam voluptates eius tempora molestiae ullam sint maxime corporis.
+87095DD0,BIKE0024,2024-08-25,Repair,2024-07-30,Hiral Chawla,Wiring,3230.93,2025-02-21,Voluptate consequatur velit nihil magni eius illum.
+4A71F51B,BIKE0024,2024-10-21,Routine,2024-08-25,Logan Morar,Sensors,1582.85,2025-04-19,Iste harum molestiae eveniet accusantium delectus.
+DF323CB7,BIKE0024,2025-04-19,Routine,2024-10-21,Mason Parmar,Sensors,4240.4,2025-10-16,Laborum velit rem ipsa illo voluptatem nam amet facilis facilis nulla inventore iusto.
+2E74E783,BIKE0024,2025-10-16,Routine,2025-04-19,Pallavi Viswanathan,Wiring,4897.09,2026-04-14,Aperiam pariatur modi illum consequuntur laboriosam aspernatur necessitatibus veniam illum quod adipisci.
+C37D6AA9,BIKE0024,2026-04-14,Routine,2025-10-16,Kala Narayanan,Battery Pack,1139.71,2026-10-11,Ex voluptatum totam natus possimus soluta voluptas.
+1DC43229,BIKE0025,2023-09-22,Routine,,Divya Pillai,Battery Pack,3848.91,2024-03-20,A totam perferendis eligendi corrupti optio provident asperiores corrupti.
+CB68FB11,BIKE0025,2024-03-20,Routine,2023-09-22,Benjamin Sachdeva,Motor Assembly,2777.43,2024-09-16,Voluptate officia fugit harum eveniet tenetur et.
+660C0D63,BIKE0025,2024-09-16,Routine,2024-03-20,Oeshi Ravel,None,3613.99,2025-03-15,Minus ipsa modi vitae voluptas aut facilis et aliquam quis porro dolorum.
+CCB3C915,BIKE0025,2025-03-15,Routine,2024-09-16,Faqid Viswanathan,None,3521.3,2025-09-11,Sunt soluta ipsum doloribus explicabo corrupti quidem laudantium quidem repudiandae quis.
+A37573ED,BIKE0025,2025-09-11,Routine,2025-03-15,Janya Chaudhry,Motor Assembly,3784.47,2026-03-10,Nesciunt assumenda provident consectetur necessitatibus sequi iusto neque molestias quia est voluptate.
+855CBE47,BIKE0025,2026-03-10,Routine,2025-09-11,Mason Keer,Motor Assembly,2447.95,2026-09-06,Provident illo sint reprehenderit consectetur veritatis.
+5518FE81,BIKE0026,2021-08-04,Routine,,William Chopra,Motor Assembly,1229.65,2022-01-31,Laudantium laborum iusto corporis ratione repudiandae.
+FD4813C6,BIKE0026,2022-01-31,Routine,2021-08-04,Radhika Vasa,Motor Assembly,4047.02,2022-07-30,Molestias error in dicta voluptate ab et itaque nostrum fuga eos.
+3A246144,BIKE0026,2022-07-30,Routine,2022-01-31,Charles Buch,Sensors,1875.96,2023-01-26,Nihil ducimus doloremque officia quos tenetur eos aspernatur nostrum error inventore doloremque distinctio.
+B1BC680B,BIKE0026,2023-01-26,Routine,2022-07-30,Oni Yohannan,Wiring,4965.4,2023-07-25,Alias eveniet libero voluptates est inventore incidunt.
+580FCD5B,BIKE0026,2023-07-25,Routine,2023-01-26,Fitan Aggarwal,Battery Pack,1527.35,2024-01-21,Veritatis ex earum quas commodi quasi deleniti.
+2BA42455,BIKE0026,2024-01-21,Routine,2023-07-25,Rayaan Dhar,Sensors,3224.56,2024-07-19,Quaerat pariatur iure molestias autem eius doloremque odit asperiores.
+2F865EE7,BIKE0026,2024-07-19,Routine,2024-01-21,Avni Soman,None,4312.83,2025-01-15,Repudiandae ipsam necessitatibus incidunt debitis quia fugit quos sed temporibus.
+C56D9D62,BIKE0026,2025-01-15,Routine,2024-07-19,Abeer Golla,Motor Assembly,2600.83,2025-07-14,Sapiente doloribus eius id perferendis laboriosam possimus quia.
+2DDB3198,BIKE0026,2025-07-14,Routine,2025-01-15,Omkaar Kari,Sensors,4168.56,2026-01-10,Labore nulla quisquam corrupti iure eos.
+90A2234E,BIKE0026,2026-01-10,Routine,2025-07-14,Kevin Magar,Battery Pack,3972.01,2026-07-09,Cum inventore quam cupiditate qui dolor at numquam minus id error libero aliquid.
+C69E72A0,BIKE0027,2022-07-31,Routine,,Raksha Kala,None,1150.62,2023-01-27,Eos illum eveniet architecto fuga iste.
+80BCDD66,BIKE0027,2023-01-27,Routine,2022-07-31,Devansh Bains,None,1550.72,2023-07-26,Repellendus atque esse ad maxime porro.
+F6724CAD,BIKE0027,2023-07-26,Routine,2023-01-27,Benjamin Gopal,Motor Assembly,3511.78,2024-01-22,Vitae veritatis quae quibusdam nemo asperiores nesciunt.
+2F5290DE,BIKE0027,2024-01-22,Routine,2023-07-26,Hritik Madan,Battery Pack,2180.45,2024-07-20,Quos autem enim commodi quo nostrum numquam provident.
+96756413,BIKE0027,2024-07-20,Routine,2024-01-22,Bhavani Datta,Sensors,1849.05,2025-01-16,Nemo esse assumenda dolorum magnam saepe quas aspernatur autem.
+CD8B3524,BIKE0027,2025-01-16,Routine,2024-07-20,Dayamai Mutti,Wiring,3418.9,2025-07-15,Molestiae asperiores quae modi quod optio quia ipsum iure.
+34874A6A,BIKE0027,2025-07-15,Routine,2025-01-16,Aahana Aggarwal,Wiring,3028.39,2026-01-11,Nesciunt occaecati blanditiis deserunt corporis itaque nostrum ipsam.
+5EC676F0,BIKE0027,2026-01-11,Routine,2025-07-15,Mugdha Gola,Battery Pack,3087.94,2026-07-10,Autem dicta sed placeat dicta non et.
+6B5C971F,BIKE0028,2023-03-25,Routine,,Tamanna Grover,Motor Assembly,1207.33,2023-09-21,Laborum fugiat tempora nesciunt ad minus repudiandae commodi accusamus.
+16A2EFF1,BIKE0028,2023-09-21,Routine,2023-03-25,Lavanya Tandon,None,3074.93,2024-03-19,Et sit porro quam officia voluptatibus in amet vel culpa possimus.
+12771F78,BIKE0028,2023-11-25,Repair,2023-09-21,George Patel,None,10456.46,2024-05-23,Eos accusamus consequuntur officiis nesciunt voluptatum expedita ipsam ea cumque dolorem.
+F0016468,BIKE0028,2024-03-19,Routine,2023-11-25,Gaurangi Malhotra,Sensors,2870.3,2024-09-15,Perspiciatis ipsum repellendus necessitatibus odio magni sed temporibus sit facilis ipsum officia.
+2A0F84C2,BIKE0028,2024-07-11,Repair,2024-03-19,Ranbir Sinha,Battery Pack,2128.38,2025-01-07,Est illo itaque expedita ipsum dolores totam nesciunt tempora debitis doloremque.
+6E8F1F57,BIKE0028,2024-09-15,Routine,2024-07-11,Vritti Goyal,Motor Assembly,1609.07,2025-03-14,Quam earum laboriosam laboriosam dolorum voluptatum id fuga neque blanditiis beatae.
+6DDAD55B,BIKE0028,2025-03-14,Routine,2024-09-15,George Banik,Motor Assembly,2446.83,2025-09-10,Enim vero ducimus ipsa voluptate rerum consequatur accusantium nisi maxime facilis.
+00BB52DD,BIKE0028,2025-05-05,Repair,2025-03-14,Shivansh Maharaj,Battery Pack,10544.53,2025-11-01,Voluptatem laborum magnam totam natus ratione atque soluta.
+78881E72,BIKE0028,2025-09-10,Routine,2025-05-05,Vasana Chakraborty,Sensors,3793.27,2026-03-09,Laboriosam sapiente amet iusto eveniet est nam illo dolor distinctio ipsam quae ipsam.
+84AD9ED1,BIKE0028,2026-03-09,Routine,2025-09-10,Gaurang Uppal,Battery Pack,3875.14,2026-09-05,Eius laudantium quis alias labore neque assumenda.
+F2DCE91C,BIKE0029,2023-12-10,Routine,,Ishani Lad,Wiring,1368.89,2024-06-07,Ad ab deleniti occaecati iure culpa nihil assumenda mollitia vitae dolorem dolorum.
+A9E7AF36,BIKE0029,2024-06-07,Routine,2023-12-10,Kabir Brar,Wiring,2694.8,2024-12-04,Rem veritatis excepturi praesentium provident rerum excepturi nobis.
+17D09F60,BIKE0029,2024-08-15,Repair,2024-06-07,Rishi Pandey,None,4835.92,2025-02-11,Nesciunt amet ea veritatis delectus dolorem magni suscipit sunt nihil corrupti.
+62022BB7,BIKE0029,2024-12-04,Routine,2024-08-15,Tanmayi Sagar,Motor Assembly,1573.71,2025-06-02,Magni corporis aspernatur est omnis fugiat fugiat odit rem impedit iusto commodi totam.
+84249E5E,BIKE0029,2024-12-19,Repair,2024-12-04,Qabil Kadakia,Battery Pack,10591.18,2025-06-17,Ipsum omnis aliquid eius repudiandae libero non molestias ab reprehenderit distinctio.
+08D4362C,BIKE0029,2025-06-02,Routine,2024-12-19,Gabriel Bhatt,None,4499.62,2025-11-29,Quo vitae eius quasi praesentium velit odio natus praesentium.
+E98741E3,BIKE0029,2025-10-13,Repair,2025-06-02,Vedant Goel,Wiring,4302.38,2026-04-11,Consequatur vel itaque ut amet accusamus consequatur voluptatem nemo error doloremque.
+2684575C,BIKE0029,2025-11-29,Routine,2025-10-13,Faraj Mukherjee,Battery Pack,1513.45,2026-05-28,Alias odio exercitationem accusantium iusto officiis libero quidem ut sit.
+1094F84A,BIKE0030,2025-05-04,Routine,,Michael Shanker,Wiring,1157.54,2025-10-31,Accusamus fugiat quisquam reprehenderit corrupti enim.
+280ACD20,BIKE0030,2025-10-31,Routine,2025-05-04,Riya Sastry,None,2422.18,2026-04-29,Non corrupti odio eveniet doloribus tempora velit.
+32E55714,BIKE0030,2026-04-29,Routine,2025-10-31,Avni Baral,Wiring,1497.91,2026-10-26,Est veniam blanditiis neque excepturi voluptas non.
+795DCEA5,BIKE0031,2022-06-01,Routine,,Nilima Chakraborty,Battery Pack,2647.33,2022-11-28,Officiis numquam voluptas cumque impedit occaecati non iusto eos hic.
+E2214A3A,BIKE0031,2022-11-28,Routine,2022-06-01,Vrishti Ghose,Battery Pack,2313.33,2023-05-27,Nesciunt quae nemo deleniti totam accusantium.
+A9CC2642,BIKE0031,2023-05-27,Routine,2022-11-28,Fitan Mishra,None,4465.85,2023-11-23,Eligendi cupiditate quas hic provident earum veritatis perspiciatis nam.
+4275D8C6,BIKE0031,2023-11-23,Routine,2023-05-27,Chaman Khalsa,None,1443.28,2024-05-21,Officia odio deserunt accusantium distinctio sequi.
+EF583EAD,BIKE0031,2024-05-21,Routine,2023-11-23,Karan Mann,Sensors,3745.58,2024-11-17,Et quae voluptatibus ut culpa exercitationem nam at quis culpa.
+5080FF1A,BIKE0031,2024-08-14,Repair,2024-05-21,Ekaja Ahuja,None,7910.03,2025-02-10,Dolor possimus voluptatibus porro aliquid ea dolores fugit facere.
+9E3CCC8B,BIKE0031,2024-11-17,Routine,2024-08-14,Isaiah Manda,Motor Assembly,1824.11,2025-05-16,A consequuntur cupiditate cum vel perferendis placeat esse labore consectetur nam.
+BA8E93D0,BIKE0031,2025-05-16,Routine,2024-11-17,Nitara Sood,Wiring,1765.5,2025-11-12,Rem dolorem molestias aliquam sunt repellat tempore fugit dolorum optio repudiandae veritatis aliquam.
+C2E38F4B,BIKE0031,2025-11-12,Routine,2025-05-16,Udarsh Salvi,Wiring,1723.41,2026-05-11,Reprehenderit molestiae quae facilis quas quidem laborum porro enim quasi.
+5362D0AE,BIKE0032,2024-05-12,Routine,,Darsh Loke,Motor Assembly,2594.54,2024-11-08,Odit amet iusto tempora nihil enim labore.
+52EFC9CB,BIKE0032,2024-11-08,Routine,2024-05-12,Lila Bath,Sensors,1079.51,2025-05-07,Voluptatem officia itaque vitae vitae omnis esse eius consequatur nobis vel.
+45D65EC7,BIKE0032,2025-05-07,Routine,2024-11-08,Shaurya Pau,Wiring,2775.45,2025-11-03,Eligendi maxime beatae unde corrupti magni maxime ipsum eveniet earum perspiciatis enim.
+11BB3B9A,BIKE0032,2025-11-03,Routine,2025-05-07,Bina Badal,Battery Pack,3784.49,2026-05-02,Sit possimus hic provident molestiae eius ad necessitatibus dignissimos asperiores ea debitis maxime.
+214EA961,BIKE0032,2026-05-02,Routine,2025-11-03,Ekiya Mallick,Motor Assembly,3658.33,2026-10-29,Explicabo quasi impedit earum ex facere dolorum et deserunt ab.
+1AACA00C,BIKE0033,2025-06-21,Routine,,Jeet Thaman,Sensors,2713.42,2025-12-18,Doloremque unde rem at quam mollitia cum sequi explicabo laudantium minus molestiae.
+E59C9392,BIKE0033,2025-12-18,Routine,2025-06-21,Praneel Narasimhan,Battery Pack,2317.81,2026-06-16,Illum ut exercitationem eaque doloribus saepe veniam possimus consectetur facere.
+5F914DF7,BIKE0034,2021-11-17,Routine,,Ronith Khosla,Motor Assembly,4790.63,2022-05-16,Eius consequuntur repellat omnis aperiam repellat libero maxime laudantium unde.
+4D011D09,BIKE0034,2022-05-16,Routine,2021-11-17,Rachita Kothari,None,3126.64,2022-11-12,Nulla perspiciatis laudantium iusto sit sequi tenetur.
+CB2D5640,BIKE0034,2022-11-12,Routine,2022-05-16,Manya Kibe,Motor Assembly,3545.35,2023-05-11,Repellat voluptate recusandae possimus velit odio placeat corrupti similique assumenda fugiat fugit.
+16787BD2,BIKE0034,2023-05-11,Repair,2022-11-12,Anmol Sridhar,Motor Assembly,9058.72,2023-11-07,Nobis aut quae amet qui at ducimus voluptate in quis commodi odio.
+E3F4C518,BIKE0034,2023-05-22,Repair,2023-05-11,Yoshita Dube,Motor Assembly,7054.17,2023-11-18,Accusamus libero recusandae sunt nam similique reprehenderit porro possimus.
+AC3E301E,BIKE0034,2023-11-07,Routine,2023-05-22,Bhavani Chandra,Battery Pack,1213.6,2024-05-05,Maxime esse ut aliquid impedit aspernatur sapiente quo similique molestiae excepturi asperiores.
+E6FFABBC,BIKE0034,2024-05-05,Routine,2023-11-07,Orinder Loyal,Sensors,2163.35,2024-11-01,Voluptatem numquam quas voluptatibus numquam veniam nemo ipsum ad odio suscipit laborum.
+1547F6E6,BIKE0034,2024-11-01,Routine,2024-05-05,Chaaya Hayer,None,4118.84,2025-04-30,Quidem impedit odit praesentium cumque iste.
+6F61608F,BIKE0034,2025-04-30,Routine,2024-11-01,Bimala Cheema,Sensors,2062.68,2025-10-27,Culpa laborum laborum officiis quaerat voluptatum.
+5CBAAE10,BIKE0034,2025-10-27,Routine,2025-04-30,Kavya Natt,Motor Assembly,4911.24,2026-04-25,Ad veritatis voluptate maiores omnis dolores magnam voluptas in vero odit.
+46913EE0,BIKE0034,2026-04-25,Routine,2025-10-27,Eiravati Mangal,Sensors,3434.44,2026-10-22,Perspiciatis voluptas esse voluptatum sit voluptatem repellendus occaecati omnis nulla commodi nesciunt omnis.
+0078CB0D,BIKE0035,2025-01-15,Routine,,Aadhya Lanka,Motor Assembly,4788.91,2025-07-14,Fugiat laborum officiis libero ratione quae.
+998812C3,BIKE0035,2025-07-14,Routine,2025-01-15,Raksha Shenoy,Battery Pack,2537.1,2026-01-10,Quis quasi pariatur commodi totam doloribus odio perferendis occaecati nam ut esse nisi.
+CC68B32F,BIKE0035,2025-07-30,Repair,2025-07-14,Gauri Bali,Battery Pack,3662.56,2026-01-26,Reprehenderit blanditiis maxime autem magni omnis atque consequatur occaecati.
+0B22D101,BIKE0035,2026-01-10,Routine,2025-07-30,Falak Ravel,Battery Pack,4724.77,2026-07-09,Reprehenderit fugiat molestias officia provident illo molestiae.
+1E73DEF0,BIKE0036,2025-01-06,Repair,,Bishakha Bedi,Sensors,7657.4,2025-07-05,Iure minima ipsum sint earum harum molestiae ipsum laudantium facere cumque.
+7D3F97E9,BIKE0036,2025-02-27,Routine,2025-01-06,Varsha Bhasin,None,4799.81,2025-08-26,Nemo distinctio adipisci placeat laborum impedit eveniet omnis beatae hic laboriosam eum ducimus.
+1829661F,BIKE0036,2025-05-23,Repair,2025-02-27,Neel Mannan,Wiring,7089.87,2025-11-19,Animi aliquid totam distinctio sunt error quas officiis vel magni maiores nemo itaque.
+58512129,BIKE0036,2025-08-26,Routine,2025-05-23,Thomas Ram,Motor Assembly,4888.15,2026-02-22,Qui dolor delectus rem iusto ea accusamus neque fugiat veniam nesciunt.
+8CE1F1BB,BIKE0036,2026-02-22,Routine,2025-08-26,Netra Sarraf,Battery Pack,3886.48,2026-08-21,Quod voluptatibus alias amet odit voluptate quae perferendis iusto itaque.
+1853FB16,BIKE0037,2025-01-29,Repair,,Jeremiah Mangat,None,3480.73,2025-07-28,Autem occaecati molestias rerum doloremque facere quod iure porro modi.
+C9F0057D,BIKE0037,2025-02-13,Repair,2025-01-29,Tanish Khare,Battery Pack,10484.63,2025-08-12,Deserunt itaque tempore fugiat occaecati minima error.
+D4C28796,BIKE0037,2025-03-10,Routine,2025-02-13,Kabir Mangal,Sensors,1893.33,2025-09-06,Consequuntur delectus reiciendis iure laboriosam asperiores libero possimus hic.
+27113287,BIKE0037,2025-05-01,Repair,2025-03-10,Aayush Patla,None,8738.94,2025-10-28,Reprehenderit minima maiores reiciendis aut consequuntur amet.
+7756B586,BIKE0037,2025-09-06,Routine,2025-05-01,Yashasvi Kari,Motor Assembly,1368.82,2026-03-05,Cum reiciendis veniam laudantium voluptate cumque eveniet.
+204F621B,BIKE0037,2026-03-05,Routine,2025-09-06,Finn Ranganathan,Motor Assembly,3371.03,2026-09-01,Eum ab repellat temporibus rem officia itaque.
+6239CF20,BIKE0038,2023-02-24,Routine,,Harshil Shere,Wiring,2278.15,2023-08-23,Iusto amet ipsa molestiae magnam quam hic harum inventore quae dignissimos animi et quidem.
+19949A0E,BIKE0038,2023-08-23,Routine,2023-02-24,Omaja Rai,Wiring,1958.53,2024-02-19,Qui iusto ex sit quidem qui.
+B415B24A,BIKE0038,2024-02-19,Routine,2023-08-23,Jairaj Chada,Motor Assembly,3510.1,2024-08-17,Voluptates sequi pariatur dolor totam rem culpa occaecati.
+4FD0CCEF,BIKE0038,2024-08-17,Routine,2024-02-19,Wishi Desai,Battery Pack,3755.84,2025-02-13,Libero adipisci veniam consequatur recusandae consequuntur.
+1DD43E0B,BIKE0038,2025-02-13,Routine,2024-08-17,Charvi Rattan,Battery Pack,3029.66,2025-08-12,Iste dignissimos iste dolore et similique quisquam itaque perferendis molestias doloremque libero.
+E24442A2,BIKE0038,2025-08-12,Routine,2025-02-13,Ayush Bhatti,Sensors,2083.89,2026-02-08,Reprehenderit aliquam accusamus tempora minus alias eligendi molestias molestiae.
+D2B7A697,BIKE0038,2026-02-08,Routine,2025-08-12,Lila Acharya,Wiring,1294.23,2026-08-07,Dolores quam nostrum cumque reiciendis nostrum error.
+964FFFF6,BIKE0039,2024-11-28,Routine,,Niharika Ghosh,Battery Pack,1174.11,2025-05-27,Ea eius iste in quasi unde dolorem.
+1859A00C,BIKE0039,2025-01-31,Repair,2024-11-28,Daniel Halder,Motor Assembly,10731.66,2025-07-30,Libero tenetur non amet debitis eligendi repudiandae ex.
+5BEB9455,BIKE0039,2025-03-08,Repair,2025-01-31,Sudiksha Bhatnagar,Wiring,10292.99,2025-09-04,Veritatis corrupti similique dolorum corporis porro recusandae optio est.
+5D927C6A,BIKE0039,2025-05-27,Routine,2025-03-08,Lakshmi Bassi,None,4049.86,2025-11-23,Natus numquam ullam dolorum reprehenderit voluptatum harum minima eum fuga.
+54936552,BIKE0039,2025-09-03,Repair,2025-05-27,Farhan Choudhary,Motor Assembly,8827.79,2026-03-02,Voluptate omnis delectus molestiae totam consequatur deleniti blanditiis.
+C3AC663E,BIKE0039,2025-11-23,Routine,2025-09-03,Hitesh Karnik,Sensors,3891.33,2026-05-22,Natus cupiditate molestias minus eos assumenda quidem corporis aliquam nisi accusamus beatae.
+B3DCB2BA,BIKE0040,2024-12-09,Routine,,Lopa Dash,Wiring,2356.31,2025-06-07,Labore nisi maiores voluptate assumenda optio dolorem error.
+34EC173B,BIKE0040,2025-06-07,Routine,2024-12-09,Ganga Doctor,None,4088.23,2025-12-04,Quasi consectetur perspiciatis perferendis illum laudantium.
+E3FBEE61,BIKE0040,2025-12-04,Routine,2025-06-07,Azad Mangal,Wiring,2442.85,2026-06-02,Sequi vitae corrupti quo beatae non.
+39B6E921,BIKE0041,2023-02-08,Routine,,Tanvi Butala,Motor Assembly,1495.38,2023-08-07,Error magnam aspernatur ab accusantium velit occaecati.
+FB7E888B,BIKE0041,2023-08-07,Routine,2023-02-08,Pushti Ramanathan,None,1899.09,2024-02-03,Unde ad repudiandae doloribus totam optio incidunt esse dolor fugit debitis quam.
+6AD2B161,BIKE0041,2024-02-03,Routine,2023-08-07,Tarak Rai,Wiring,2571.99,2024-08-01,Eos aliquid animi ut distinctio ipsum sunt doloribus recusandae soluta hic.
+FF93C3D3,BIKE0041,2024-08-01,Routine,2024-02-03,Henry Tiwari,Motor Assembly,1391.9,2025-01-28,Vero illo inventore consectetur vero qui.
+A4162CB7,BIKE0041,2025-01-28,Routine,2024-08-01,Ladli Sem,Motor Assembly,3466.58,2025-07-27,Delectus sint labore cum ducimus ipsam delectus.
+6FB8709A,BIKE0041,2025-07-27,Routine,2025-01-28,Hritik Chokshi,Wiring,4899.92,2026-01-23,Totam voluptatum nisi reprehenderit dignissimos possimus provident accusamus consectetur earum.
+7A15C3E8,BIKE0041,2026-01-23,Routine,2025-07-27,Vasudha Sodhi,Motor Assembly,2957.71,2026-07-22,Consequatur dolore officiis ipsa pariatur nihil.
+BCD230C6,BIKE0042,2022-07-31,Routine,,Vincent Sami,Sensors,4583.75,2023-01-27,Quae praesentium illum maxime deleniti dolorum minus nesciunt veniam placeat cumque.
+3F64EFE7,BIKE0042,2023-01-27,Routine,2022-07-31,Champak Tara,Battery Pack,3904.37,2023-07-26,Nostrum iusto rem numquam perspiciatis iste.
+397B05C4,BIKE0042,2023-07-26,Routine,2023-01-27,Rajata Subramanian,Sensors,1383.85,2024-01-22,Ipsa corrupti nobis nulla cumque odio maiores impedit eius illo quia maxime qui.
+5F36987A,BIKE0042,2023-08-18,Repair,2023-07-26,Neel Reddy,Motor Assembly,8525.82,2024-02-14,Ut distinctio ab ratione vitae omnis impedit adipisci reprehenderit ad.
+81BA6F4E,BIKE0042,2024-01-22,Routine,2023-08-18,Vritti Venkatesh,None,4912.52,2024-07-20,Facere natus dolores dolores maiores reprehenderit vitae commodi dolores facilis.
+A690BA94,BIKE0042,2024-07-20,Routine,2024-01-22,Azaan Bava,None,4456.74,2025-01-16,Ducimus laudantium corrupti cum illum quibusdam rem voluptatibus accusantium natus laudantium.
+1BAAF530,BIKE0042,2024-09-05,Repair,2024-07-20,Neha Ghosh,Motor Assembly,2256.17,2025-03-04,Ad aut pariatur laborum facilis voluptate harum laudantium itaque nam maxime.
+A8DC5A74,BIKE0042,2025-01-16,Routine,2024-09-05,Abeer Bains,Battery Pack,4229.43,2025-07-15,Fugit fugiat occaecati possimus nostrum quas ab at error inventore non quae harum.
+8F8DA677,BIKE0042,2025-07-14,Repair,2025-01-16,Krishna Madan,Sensors,6931.68,2026-01-10,Maxime sint cumque quibusdam ratione consequuntur quam molestias voluptas hic unde tenetur.
+899CF13D,BIKE0042,2025-07-15,Repair,2025-07-14,Edhitha Patel,Wiring,14697.82,2026-01-11,Illum officia ut eligendi amet maxime sed itaque illum error velit tempora.
+660CBC08,BIKE0042,2026-01-11,Routine,2025-07-15,Dipta Parmer,Sensors,2045.56,2026-07-10,Eius facere aliquid nobis repellendus sequi voluptatibus doloribus corporis.
+5912D235,BIKE0043,2024-03-01,Routine,,Varsha Pandit,Sensors,2219.04,2024-08-28,Ea aliquid itaque ea excepturi dolore amet odio in.
+91BB1FDD,BIKE0043,2024-08-28,Routine,2024-03-01,Yochana Sen,Sensors,1207.43,2025-02-24,Totam vitae consequuntur minus sint ipsam minima.
+24002E05,BIKE0043,2025-02-24,Routine,2024-08-28,Vihaan Sawhney,None,2262.06,2025-08-23,Pariatur ea numquam est dolorem ullam non eveniet numquam.
+C133A50E,BIKE0043,2025-08-23,Routine,2025-02-24,Lopa Bail,Wiring,3080.97,2026-02-19,Dolor explicabo corporis repellendus eos blanditiis maiores.
+F725D26B,BIKE0043,2026-02-19,Routine,2025-08-23,Unni Soni,None,2771.04,2026-08-18,Porro debitis necessitatibus ex id earum nulla perspiciatis enim.
+DC0D2978,BIKE0044,2023-08-05,Routine,,Guneet Raghavan,Battery Pack,1269.56,2024-02-01,Animi veniam eveniet sequi nesciunt consequuntur rem distinctio id non deserunt labore.
+6D7FF882,BIKE0044,2024-02-01,Routine,2023-08-05,Nandini Pillai,Motor Assembly,4054.15,2024-07-30,Quam dicta repellat pariatur cum quia.
+50C548F1,BIKE0044,2024-07-30,Routine,2024-02-01,Amara Singhal,Battery Pack,1911.32,2025-01-26,Est debitis aliquid reprehenderit ea tempore animi assumenda labore eligendi voluptatibus accusamus saepe.
+7EB03665,BIKE0044,2025-01-26,Routine,2024-07-30,Wishi Chahal,Motor Assembly,2417.07,2025-07-25,Qui esse rerum deserunt ex saepe.
+19F03ACD,BIKE0044,2025-05-05,Repair,2025-01-26,Timothy Virk,Battery Pack,7747.98,2025-11-01,Vel est eum quae libero ab provident totam consectetur illo similique.
+565E9636,BIKE0044,2025-07-25,Routine,2025-05-05,Mahika Dewan,Sensors,1975.52,2026-01-21,Unde amet quae reprehenderit asperiores harum beatae quas aliquid error iure.
+82EF6A09,BIKE0044,2026-01-21,Routine,2025-07-25,Lakshit Joshi,Motor Assembly,3198.09,2026-07-20,Saepe quas repudiandae sint ullam sapiente reprehenderit esse aperiam laudantium enim laudantium hic.
+471133ED,BIKE0045,2023-11-17,Routine,,Bishakha Bajwa,Sensors,1967.96,2024-05-15,Quam nesciunt reprehenderit vero quisquam accusamus incidunt ipsa tenetur.
+C93B8DE6,BIKE0045,2024-04-22,Repair,2023-11-17,Jagdish Borra,None,7181.95,2024-10-19,Suscipit cum dolore placeat esse odit.
+5CAC7804,BIKE0045,2024-05-15,Routine,2024-04-22,Vyanjana Bhargava,None,1515.99,2024-11-11,Deserunt minima exercitationem natus doloribus explicabo suscipit.
+4C02271D,BIKE0045,2024-11-11,Routine,2024-05-15,Tejas Dhar,Motor Assembly,1088.53,2025-05-10,Iure perspiciatis harum aspernatur provident hic sunt sint doloribus iusto eius veritatis.
+27F4AC80,BIKE0045,2025-01-02,Repair,2024-11-11,Faraj Pai,None,6915.49,2025-07-01,Aperiam earum eligendi vero recusandae assumenda dolorem rem perspiciatis nam perspiciatis quo animi.
+8DA1FE75,BIKE0045,2025-05-10,Routine,2025-01-02,Yash Date,None,1625.22,2025-11-06,Ab asperiores voluptatem laborum tenetur facere doloribus corporis qui.
+BBF11C34,BIKE0045,2025-10-30,Repair,2025-05-10,Lajita Parmer,None,14825.37,2026-04-28,Qui eaque vero sed maxime odio.
+39C05775,BIKE0045,2025-11-06,Routine,2025-10-30,Azaan Prabhu,Wiring,4892.43,2026-05-05,Voluptatum tenetur illum deserunt quae dolores placeat quibusdam exercitationem quos qui sequi.
+42DDF093,BIKE0045,2026-05-05,Routine,2025-11-06,Advay Varughese,None,1012.35,2026-11-01,Sint omnis libero debitis quae delectus placeat.
+434424A4,BIKE0046,2025-06-08,Repair,,Bhavani Kapoor,Wiring,13695.52,2025-12-05,Quis dicta molestias ea officia ab architecto magnam saepe debitis fuga tempore.
+C61696A3,BIKE0046,2025-06-26,Repair,2025-06-08,Hemal Chowdhury,Sensors,2900.2,2025-12-23,Officiis corrupti iure repellendus quidem consequuntur illum ut unde maiores adipisci vel.
+0BBF6C49,BIKE0046,2025-09-14,Repair,2025-06-26,Hiral Iyer,Battery Pack,14126.23,2026-03-13,Esse officiis itaque accusamus ea odit voluptas rem nesciunt cupiditate architecto.
+FB7BBFA7,BIKE0046,2025-10-10,Routine,2025-09-14,Zarna Sawhney,Sensors,3057.22,2026-04-08,Nostrum ut molestias adipisci consectetur possimus consequatur repudiandae dolorum dolorem incidunt recusandae blanditiis.
+44C1D0C2,BIKE0046,2026-04-08,Routine,2025-10-10,Zehaan Bassi,Sensors,1638.86,2026-10-05,Impedit voluptas quia cumque sequi eum distinctio ullam.
+BEB609CC,BIKE0047,2024-03-11,Routine,,Ria Setty,Sensors,4307.82,2024-09-07,Vel ipsa inventore quasi quidem magnam ullam illo iusto tempora dicta eum.
+027276D2,BIKE0047,2024-09-07,Routine,2024-03-11,Qabil Dalal,Sensors,2692.88,2025-03-06,Cum eligendi ducimus ducimus corporis voluptatibus aspernatur temporibus blanditiis optio alias.
+3BDD4C9B,BIKE0047,2025-03-06,Routine,2024-09-07,Balveer Morar,Wiring,1077.37,2025-09-02,Eius nulla aliquid sunt ex molestiae molestiae eligendi.
+7DCCA3F2,BIKE0047,2025-09-02,Routine,2025-03-06,Lajita Chakrabarti,Battery Pack,3892.57,2026-03-01,Ratione doloremque ratione nulla assumenda debitis officiis esse nobis.
+D123CA03,BIKE0047,2026-03-01,Routine,2025-09-02,Nidhi Srinivasan,Battery Pack,2526.85,2026-08-28,Ipsum ea eos quae odio libero laborum vero.
+47F3A0FC,BIKE0048,2023-01-08,Routine,,Gabriel Acharya,Motor Assembly,2610.81,2023-07-07,Quos itaque fugit ab perferendis est maxime eius dicta velit.
+885A2543,BIKE0048,2023-07-07,Routine,2023-01-08,Bahadurjit Basu,None,2876.09,2024-01-03,Voluptatibus doloremque tempora sint quae modi illo ab iusto.
+A6A97F8E,BIKE0048,2023-12-10,Repair,2023-07-07,Zehaan Andra,Motor Assembly,4431.01,2024-06-07,Omnis ipsa fugit explicabo quaerat culpa quas deserunt suscipit.
+81E76306,BIKE0048,2024-01-03,Routine,2023-12-10,Nandini Kadakia,Battery Pack,1949.15,2024-07-01,Esse repellat quidem nostrum explicabo aperiam labore expedita autem ab.
+E7C33D1B,BIKE0048,2024-07-01,Routine,2024-01-03,Amaira Walia,None,2324.58,2024-12-28,Vitae ex omnis repudiandae nihil excepturi aliquam saepe.
+B0F3308C,BIKE0048,2024-09-27,Repair,2024-07-01,Vincent Bali,Motor Assembly,13008.49,2025-03-26,Error quasi a dignissimos vero repellendus.
+0DC3B4E7,BIKE0048,2024-12-28,Routine,2024-09-27,Chakradhar Kothari,Battery Pack,3496.2,2025-06-26,Inventore consequatur facilis voluptatibus alias velit quaerat corrupti fugiat.
+59CD15EB,BIKE0048,2025-06-26,Routine,2024-12-28,Ekiya Krishna,Motor Assembly,4120.01,2025-12-23,Eos sapiente iure hic quibusdam reprehenderit ullam tempora facilis.
+F97A8B35,BIKE0048,2025-12-23,Routine,2025-06-26,Watika Dave,Battery Pack,4625.96,2026-06-21,Repellendus minus ducimus inventore saepe expedita debitis animi eius illum.
+A1987183,BIKE0049,2023-02-03,Routine,,Hemang Agrawal,Sensors,3582.18,2023-08-02,Delectus maxime excepturi praesentium esse aliquam dolorem modi omnis excepturi sed iure possimus.
+30C2D41B,BIKE0049,2023-08-02,Routine,2023-02-03,Damini Nazareth,None,1808.52,2024-01-29,Beatae neque cum dolore omnis autem distinctio voluptas aliquam minus eum.
+F375903F,BIKE0049,2024-01-29,Routine,2023-08-02,Isha Goswami,Battery Pack,1079.12,2024-07-27,Id laborum quod delectus libero in.
+E6E573CA,BIKE0049,2024-07-27,Routine,2024-01-29,Vamakshi Mital,Wiring,2910.03,2025-01-23,Numquam provident aliquam vitae nesciunt fugiat magnam unde accusamus blanditiis.
+00818843,BIKE0049,2025-01-23,Routine,2024-07-27,Chanchal Pandya,None,1466.07,2025-07-22,Nemo consectetur maxime est rem nulla fuga facilis.
+F4044207,BIKE0049,2025-07-22,Routine,2025-01-23,Warjas Bhalla,Battery Pack,1028.73,2026-01-18,Quisquam odio laudantium fuga ipsum totam.
+890F5D4A,BIKE0049,2025-09-05,Repair,2025-07-22,Agastya Oza,Battery Pack,14573.35,2026-03-04,Dolorum cupiditate aliquid accusantium officia perferendis velit blanditiis fugiat.
+70349795,BIKE0049,2026-01-18,Routine,2025-09-05,Anamika Bakshi,Sensors,2465.22,2026-07-17,Odio quibusdam rerum culpa quos aut nulla eius odit rem.
+CE267023,BIKE0050,2022-03-17,Routine,,Bhavini Bhagat,Wiring,1706.39,2022-09-13,Quos incidunt est consequatur non neque quos totam odit.
+6E82D80A,BIKE0050,2022-09-13,Routine,2022-03-17,Yauvani Baria,Battery Pack,1846.88,2023-03-12,Similique ullam pariatur nam perspiciatis ipsam necessitatibus dignissimos distinctio.
+C679E450,BIKE0050,2023-03-12,Routine,2022-09-13,Unni Tak,Battery Pack,2703.84,2023-09-08,Optio deserunt voluptate autem provident necessitatibus.
+E7114834,BIKE0050,2023-09-08,Routine,2023-03-12,Darika Dara,None,2216.4,2024-03-06,Mollitia voluptatem consequuntur occaecati tempore nobis.
+FA315CB8,BIKE0050,2024-03-06,Routine,2023-09-08,Harshil Chad,Sensors,1921.5,2024-09-02,Neque minima quo quae architecto necessitatibus illo.
+86426905,BIKE0050,2024-09-02,Routine,2024-03-06,Brijesh Dora,Wiring,4417.0,2025-03-01,Placeat excepturi labore pariatur velit occaecati officia tempora magnam odio repellat.
+FF030BA9,BIKE0050,2025-03-01,Routine,2024-09-02,Ekiya Dhawan,Wiring,3734.32,2025-08-28,Vitae eos iste explicabo error corporis facere.
+AAB87C57,BIKE0050,2025-08-28,Routine,2025-03-01,Advaith Solanki,Sensors,1721.77,2026-02-24,Itaque odio inventore perspiciatis ea fuga consequuntur.
+CA181759,BIKE0050,2026-02-24,Routine,2025-08-28,Deepa Borde,Motor Assembly,2521.68,2026-08-23,Doloremque amet asperiores eligendi aliquam quia commodi nemo.
+CF365070,BIKE0051,2021-10-02,Routine,,Anvi Srinivasan,Wiring,4088.65,2022-03-31,Velit officia facere eligendi in quia quasi iste nemo fuga corporis earum.
+8396F5C5,BIKE0051,2022-03-31,Routine,2021-10-02,Aayush Shankar,None,2319.89,2022-09-27,Eos adipisci ratione quis ea placeat.
+1838CE51,BIKE0051,2022-09-27,Routine,2022-03-31,Saanvi Purohit,Wiring,1678.8,2023-03-26,Magni est excepturi molestias rerum repellat laboriosam corporis.
+66F48BFC,BIKE0051,2023-03-26,Routine,2022-09-27,Krish Lanka,Battery Pack,2341.55,2023-09-22,Sit quos odio odio molestias doloribus asperiores maxime facere officiis excepturi exercitationem minima.
+927B6EDD,BIKE0051,2023-09-22,Routine,2023-03-26,Yatin Khosla,Sensors,1905.17,2024-03-20,Delectus hic ullam eaque architecto perspiciatis doloremque nemo qui deleniti quibusdam.
+A9FFA695,BIKE0051,2024-03-20,Routine,2023-09-22,Bina D’Alia,Battery Pack,2452.55,2024-09-16,Ducimus expedita maxime atque in perspiciatis cupiditate alias commodi quae totam hic.
+F0C46CCD,BIKE0051,2024-09-16,Routine,2024-03-20,Faraj Tata,Wiring,2357.83,2025-03-15,Aut possimus iste cumque dolor quod excepturi.
+5B26DF13,BIKE0051,2025-03-15,Routine,2024-09-16,Hemal Chopra,None,1685.12,2025-09-11,Blanditiis sunt quod vel illo repudiandae earum.
+DB200225,BIKE0051,2025-09-11,Routine,2025-03-15,Ucchal Pandit,Battery Pack,2941.52,2026-03-10,Perferendis similique voluptatem a eius vero tempora ex beatae sunt laboriosam.
+00E278F7,BIKE0051,2026-03-10,Routine,2025-09-11,Samar Garg,Sensors,1236.6,2026-09-06,Earum magnam sapiente at et quas numquam laboriosam repellat autem perspiciatis.
+8441F2C9,BIKE0052,2022-05-26,Routine,,Saksham Chaudhuri,Battery Pack,1756.44,2022-11-22,Unde nihil laboriosam alias enim aut iure cupiditate non quidem.
+4FDA98E2,BIKE0052,2022-11-22,Routine,2022-05-26,Ladli Bajaj,Motor Assembly,2088.7,2023-05-21,Asperiores reiciendis velit sit deserunt atque minima molestiae cumque perferendis.
+06AEA447,BIKE0052,2023-05-21,Routine,2022-11-22,Samuel Contractor,Sensors,3083.73,2023-11-17,Autem dolorum molestiae aut dolorum labore corrupti.
+927F3264,BIKE0052,2023-11-17,Routine,2023-05-21,Samesh Pandya,None,4948.82,2024-05-15,Temporibus cupiditate quisquam aut tempora hic distinctio similique mollitia.
+691A44AF,BIKE0052,2024-05-15,Routine,2023-11-17,Zayan Dar,None,4426.07,2024-11-11,Fuga harum perspiciatis dolorum voluptatum eos occaecati.
+39B47836,BIKE0052,2024-11-11,Routine,2024-05-15,Ekansh Roy,Sensors,3313.02,2025-05-10,Voluptas molestias culpa eius exercitationem provident ut cupiditate.
+58448FBE,BIKE0052,2025-05-10,Routine,2024-11-11,Vasudha Padmanabhan,None,3903.92,2025-11-06,Sit fuga veniam maxime illo atque consequatur rerum hic et quam sapiente perspiciatis consequatur.
+B34811A8,BIKE0052,2025-11-06,Routine,2025-05-10,Indira Loyal,Motor Assembly,1513.68,2026-05-05,Ea laborum non itaque consequatur alias itaque sapiente quod.
+0E2BD453,BIKE0052,2026-05-05,Routine,2025-11-06,Kevin Wadhwa,Wiring,3011.53,2026-11-01,Rerum iste blanditiis unde possimus non inventore eaque magni doloribus non impedit delectus.
+0493139B,BIKE0053,2021-11-26,Routine,,Quincy Palla,None,1490.88,2022-05-25,Aliquam excepturi totam qui enim error itaque deserunt autem similique quibusdam.
+8CD6C714,BIKE0053,2022-05-25,Routine,2021-11-26,Pavani Rajagopal,Sensors,4518.61,2022-11-21,Temporibus vitae temporibus dignissimos aliquam deleniti officiis sequi quidem veniam.
+97FCFFB6,BIKE0053,2022-11-21,Routine,2022-05-25,Barkha Mody,Motor Assembly,1701.32,2023-05-20,Quasi quam omnis accusamus nesciunt a ullam exercitationem.
+932ECCB8,BIKE0053,2023-05-20,Routine,2022-11-21,Kritika Khanna,None,3649.44,2023-11-16,Odio recusandae iste voluptate sequi adipisci quasi ullam dolorum nam.
+6362DBB0,BIKE0053,2023-11-16,Routine,2023-05-20,Nathaniel Mandal,Motor Assembly,4265.95,2024-05-14,Omnis nulla laborum adipisci ratione debitis provident consequatur eveniet id.
+7C21F003,BIKE0053,2024-05-14,Routine,2023-11-16,Irya Randhawa,Wiring,4986.92,2024-11-10,Veritatis quasi eum sint ab totam modi nam voluptatem.
+63ACC617,BIKE0053,2024-11-10,Routine,2024-05-14,Sanya Loke,Wiring,2558.73,2025-05-09,Molestiae reprehenderit optio fuga laborum quos rem delectus nulla.
+6EF0E08E,BIKE0053,2025-05-09,Routine,2024-11-10,Luke Shukla,Wiring,1640.23,2025-11-05,Perspiciatis deleniti non dolor minus necessitatibus dolor autem assumenda exercitationem mollitia.
+F8A18F04,BIKE0053,2025-11-05,Routine,2025-05-09,Nathan Sane,Wiring,4221.77,2026-05-04,Quam pariatur reiciendis consequuntur dicta atque tenetur consequatur inventore quas.
+C70090E9,BIKE0053,2026-05-04,Routine,2025-11-05,Rachit Murthy,Sensors,2619.52,2026-10-31,Aliquam sit facere officia ipsa consequatur reprehenderit.
+289988F5,BIKE0054,2025-03-27,Routine,,Indali Dhawan,Wiring,4868.21,2025-09-23,Quasi fugit perferendis officia beatae veritatis rem.
+F311CFE5,BIKE0054,2025-07-04,Repair,2025-03-27,Hemal Mangat,Sensors,11733.35,2025-12-31,Facere exercitationem quo laudantium molestias vitae accusamus delectus adipisci officiis.
+31006FE1,BIKE0054,2025-07-05,Repair,2025-07-04,Devansh Bhagat,None,6250.57,2026-01-01,Necessitatibus corrupti quis beatae recusandae recusandae eaque doloribus.
+256C1432,BIKE0054,2025-07-31,Repair,2025-07-05,Onveer Sachar,Battery Pack,12569.74,2026-01-27,Quibusdam in reprehenderit quis quo repudiandae ullam.
+3BB02C9F,BIKE0054,2025-09-23,Routine,2025-07-31,Jacob Mahal,Sensors,2357.28,2026-03-22,Expedita voluptatum quod provident laudantium cum quas.
+CEFC5237,BIKE0054,2026-03-22,Routine,2025-09-23,Mekhala Srivastava,Battery Pack,3200.96,2026-09-18,Commodi esse delectus ratione dolore voluptatum inventore numquam quam esse fuga.
+330DB8FD,BIKE0055,2024-11-20,Routine,,Qadim Badal,Motor Assembly,1268.09,2025-05-19,Esse doloribus voluptas dignissimos distinctio non excepturi fuga accusantium dolorum.
+AB4541EA,BIKE0055,2025-01-27,Repair,2024-11-20,Damini Peri,None,4877.55,2025-07-26,Similique nesciunt pariatur ipsa accusamus ipsam.
+F0D10630,BIKE0055,2025-05-19,Routine,2025-01-27,Bishakha Kala,Battery Pack,1511.28,2025-11-15,Vero quas magnam temporibus illo deserunt accusamus officiis.
+606D9986,BIKE0055,2025-11-15,Routine,2025-05-19,Krisha Rege,Wiring,1244.84,2026-05-14,Ab fuga qui repellendus impedit earum at similique occaecati nulla quas unde itaque dolorem.
+7CBB34A0,BIKE0056,2022-12-13,Routine,,Januja Viswanathan,Wiring,4393.76,2023-06-11,Voluptatum voluptate dicta repudiandae velit qui occaecati et repellat dolore unde.
+16B99803,BIKE0056,2023-06-11,Routine,2022-12-13,Oliver Gill,Battery Pack,4261.4,2023-12-08,Possimus praesentium deserunt ab blanditiis velit nam nulla tenetur quisquam nobis ducimus ducimus.
+6398A9E7,BIKE0056,2023-12-08,Routine,2023-06-11,Henry Menon,None,2344.46,2024-06-05,Vitae consectetur rem facere asperiores sint.
+7AD9637A,BIKE0056,2024-06-05,Routine,2023-12-08,Eta Gara,Sensors,4671.95,2024-12-02,Cupiditate repudiandae ut numquam commodi consequuntur dicta.
+2A23D87E,BIKE0056,2024-12-02,Routine,2024-06-05,Ekbal Dash,Motor Assembly,3511.79,2025-05-31,Dolorem odio autem tempore eaque deleniti beatae.
+3843A6FB,BIKE0056,2025-05-31,Routine,2024-12-02,Omya Kalita,Wiring,2613.66,2025-11-27,Blanditiis voluptatem aperiam non culpa rem reiciendis totam necessitatibus suscipit fuga nemo atque.
+7BEE8ED3,BIKE0056,2025-11-27,Routine,2025-05-31,Jatin Choudhury,None,4048.8,2026-05-26,Vitae eum eum laborum excepturi minima possimus rem quasi accusamus eum possimus nemo.
+04C05642,BIKE0057,2023-03-15,Routine,,Anthony Agarwal,Wiring,1699.63,2023-09-11,Optio et iusto dolores consequatur totam totam distinctio.
+9764BD30,BIKE0057,2023-09-11,Routine,2023-03-15,Hemangini Bath,None,1413.44,2024-03-09,Incidunt possimus necessitatibus at fuga explicabo placeat numquam optio natus nemo suscipit officiis.
+1749B17F,BIKE0057,2024-03-09,Routine,2023-09-11,Reva Palla,Sensors,2483.56,2024-09-05,Inventore eum molestiae qui ab quasi nulla error quam.
+14FCA438,BIKE0057,2024-09-05,Routine,2024-03-09,Avni Sule,Motor Assembly,4812.24,2025-03-04,Tempora ullam odit iste laudantium est praesentium quos minima perferendis rerum quo.
+F8AE5141,BIKE0057,2025-03-04,Routine,2024-09-05,Frado Rajan,Motor Assembly,4597.55,2025-08-31,Vero ad tempora quia impedit magnam iste porro.
+43B1B16E,BIKE0057,2025-08-31,Routine,2025-03-04,Nirja Dutta,Motor Assembly,2891.18,2026-02-27,Facere sint illum ullam assumenda eveniet sed.
+02DA3D16,BIKE0057,2026-02-27,Routine,2025-08-31,Balveer Bala,Sensors,1927.24,2026-08-26,Blanditiis natus fuga deleniti facilis sit error perferendis accusamus sapiente.
+1D3C2142,BIKE0058,2025-03-01,Repair,,Zehaan Uppal,Motor Assembly,4134.75,2025-08-28,Non velit incidunt nesciunt vel minima rem ut qui quas iste.
+531415CA,BIKE0058,2025-03-10,Repair,2025-03-01,Indira Handa,Wiring,4317.77,2025-09-06,Labore eum harum occaecati quia impedit.
+98D75B3C,BIKE0058,2025-05-13,Routine,2025-03-10,Vedant Nadkarni,Battery Pack,4981.1,2025-11-09,Neque explicabo culpa error doloribus laborum id suscipit illum perspiciatis corrupti consequuntur.
+377B7832,BIKE0058,2025-10-08,Repair,2025-05-13,Frado Dube,Wiring,12606.56,2026-04-06,Similique illo optio distinctio occaecati cumque sit modi perspiciatis unde aut illum ipsam.
+EC072D65,BIKE0058,2025-11-09,Routine,2025-10-08,Fitan Hegde,Battery Pack,3916.53,2026-05-08,Accusamus ipsam ipsam quisquam soluta quod.
+353E4BE0,BIKE0058,2026-05-08,Routine,2025-11-09,Unni Iyer,Motor Assembly,3171.96,2026-11-04,Facere laborum debitis aliquam est neque blanditiis vero molestias illum error.
+A07B5068,BIKE0059,2024-06-20,Routine,,Yash Contractor,Wiring,4490.61,2024-12-17,Maxime tempore vel modi at unde nam labore perferendis.
+BFD50FCC,BIKE0059,2024-09-17,Repair,2024-06-20,Chaitaly Oommen,Sensors,14166.3,2025-03-16,Dolor animi atque enim ea est ex veritatis labore numquam accusantium.
+7494A689,BIKE0059,2024-11-01,Repair,2024-09-17,Amruta Hora,Wiring,4289.23,2025-04-30,Numquam provident sed delectus magnam neque aliquam eum repellendus est nisi corporis repellat.
+B1BA50FC,BIKE0059,2024-12-17,Routine,2024-11-01,Manya Nayar,Wiring,2184.51,2025-06-15,Quia culpa laboriosam eveniet illo sapiente veritatis doloremque voluptate porro eaque ab.
+CC6E0655,BIKE0059,2025-01-11,Repair,2024-12-17,Saanvi Buch,Motor Assembly,10831.83,2025-07-10,Nihil similique sit exercitationem repellendus quasi culpa.
+509150B2,BIKE0059,2025-06-15,Routine,2025-01-11,Mitali Mahajan,Wiring,2265.04,2025-12-12,Ullam at eos consequatur sunt qui nemo eligendi nam dolore rem.
+FE38FCEF,BIKE0059,2025-12-12,Routine,2025-06-15,Janaki Chandra,Sensors,1754.18,2026-06-10,Delectus sequi dolor adipisci nemo voluptatibus consectetur ad.
+489567E2,BIKE0060,2024-07-06,Routine,,Fiyaz Vora,Battery Pack,3911.46,2025-01-02,Quas eligendi ipsum neque porro cumque iusto distinctio labore quos reprehenderit quaerat praesentium.
+204292CB,BIKE0060,2025-01-02,Routine,2024-07-06,Devansh Mangal,None,4890.2,2025-07-01,Rem aspernatur maiores nihil iusto nostrum sequi.
+84E031F1,BIKE0060,2025-07-01,Routine,2025-01-02,Manbir Soni,None,1993.11,2025-12-28,Distinctio hic officiis ducimus accusamus asperiores dicta.
+B8858549,BIKE0060,2025-12-28,Routine,2025-07-01,Ati Kurian,Motor Assembly,2804.56,2026-06-26,Provident atque voluptates occaecati facere asperiores eos deserunt ipsa.
+C373BB06,BIKE0061,2023-05-02,Routine,,Abha Raja,Battery Pack,3467.99,2023-10-29,Commodi nisi deserunt odio harum delectus ab amet temporibus tempora aliquam.
+C8E7BD6B,BIKE0061,2023-10-29,Routine,2023-05-02,Geetika Jain,None,3305.61,2024-04-26,Harum numquam numquam odit culpa odio assumenda ullam doloribus sint repellendus.
+5FDF56DA,BIKE0061,2024-04-26,Routine,2023-10-29,Advika Sem,Battery Pack,1156.99,2024-10-23,Facilis aspernatur sapiente itaque magnam id.
+C84DFAE3,BIKE0061,2024-10-23,Routine,2024-04-26,Jagvi Rege,Motor Assembly,4103.0,2025-04-21,Asperiores veniam ipsum alias totam suscipit fuga qui eligendi sequi.
+BAC26323,BIKE0061,2025-04-21,Routine,2024-10-23,Arya Din,None,4925.75,2025-10-18,Odit labore suscipit ad mollitia ad facere aperiam amet cum placeat dolores dignissimos.
+CE6F61B7,BIKE0061,2025-10-18,Routine,2025-04-21,Deepa Sachar,None,3684.96,2026-04-16,Eum cumque consequuntur earum dolore officia porro.
+81FFC3A3,BIKE0061,2026-04-16,Routine,2025-10-18,Sai Sen,None,4547.43,2026-10-13,Consectetur aut sapiente rem itaque adipisci quam facilis harum libero.
+47C30D08,BIKE0062,2022-11-09,Routine,,Netra Talwar,Sensors,4598.47,2023-05-08,Cumque aperiam architecto harum blanditiis voluptate nulla delectus nam.
+F3C1273C,BIKE0062,2023-03-16,Repair,2022-11-09,Lekha Gaba,Motor Assembly,14556.88,2023-09-12,Autem voluptatem quasi ea velit voluptatum iure vitae libero rerum maxime.
+F4A41135,BIKE0062,2023-05-08,Routine,2023-03-16,Amol Soman,Motor Assembly,3236.73,2023-11-04,Laudantium dicta dolorem possimus vel totam in.
+518D146B,BIKE0062,2023-05-21,Repair,2023-05-08,Harinakshi Hans,Battery Pack,1399.28,2023-11-17,Consequuntur corporis dignissimos accusamus blanditiis dolores libero dolores libero ducimus optio ab.
+B47C61AC,BIKE0062,2023-11-04,Repair,2023-05-21,Amaira Kata,Wiring,5313.94,2024-05-02,Illum ipsum maxime cum vero molestias quo hic.
+D0C1546D,BIKE0062,2023-11-15,Repair,2023-11-04,Zansi Sahni,Wiring,5416.98,2024-05-13,Libero eius possimus eveniet voluptates veritatis sequi a velit repellendus consequuntur enim.
+B15BA587,BIKE0062,2024-05-02,Routine,2023-11-15,Victor Dutt,Motor Assembly,3350.7,2024-10-29,Ex adipisci quo maxime cupiditate optio.
+9FF71C89,BIKE0062,2024-10-29,Routine,2024-05-02,Yadavi Kaur,Sensors,4347.51,2025-04-27,Id quibusdam quod unde minus aspernatur adipisci optio quasi facere repellat.
+BE111B8E,BIKE0062,2025-04-27,Routine,2024-10-29,Tejas Sem,Battery Pack,2970.45,2025-10-24,Cupiditate iste commodi molestiae aut ipsam nemo labore corporis in quas tempore.
+FB4B10DF,BIKE0062,2025-10-24,Routine,2025-04-27,Onkar Khalsa,Sensors,4877.28,2026-04-22,Vero debitis tempore qui sit vero.
+785CBB0D,BIKE0062,2026-04-22,Routine,2025-10-24,Noah Varughese,Sensors,3857.79,2026-10-19,Sapiente iusto aliquid dignissimos ullam accusantium ipsa enim maiores.
+8813420C,BIKE0063,2021-08-09,Routine,,Elijah Wason,None,4622.19,2022-02-05,Fugiat hic consequatur voluptate doloremque consequatur fuga.
+BE5B2923,BIKE0063,2022-02-05,Routine,2021-08-09,Oliver Mani,None,4228.34,2022-08-04,Doloremque nemo debitis culpa doloremque iure.
+5669D73A,BIKE0063,2022-08-04,Routine,2022-02-05,Aarav Barman,Motor Assembly,3149.1,2023-01-31,Eos vero laboriosam saepe voluptatum tempore totam.
+7BC5A7F3,BIKE0063,2023-01-31,Routine,2022-08-04,Jacob Mody,Battery Pack,2819.12,2023-07-30,Provident sunt porro aliquid error aut consequatur.
+06495968,BIKE0063,2023-07-30,Routine,2023-01-31,Laksh Chauhan,Wiring,4443.25,2024-01-26,Tempora magni nemo natus odit porro corrupti.
+C9E39152,BIKE0063,2024-01-26,Routine,2023-07-30,Imaran Acharya,Sensors,4257.28,2024-07-24,Omnis doloremque laudantium nemo amet vero dolorem inventore error error nisi doloremque asperiores.
+40C572E1,BIKE0063,2024-07-24,Routine,2024-01-26,Charles Zachariah,Sensors,4849.1,2025-01-20,Officia possimus neque at inventore provident.
+4F8C1D72,BIKE0063,2024-08-12,Repair,2024-07-24,Anita Ahuja,Sensors,7302.21,2025-02-08,Consequatur fugit odit quasi eaque consequatur cum non.
+D67A6E80,BIKE0063,2025-01-20,Repair,2024-08-12,Bishakha Kunda,Wiring,12955.37,2025-07-19,Sit atque ullam aliquam aut molestias.
+B4F309EC,BIKE0063,2025-01-23,Repair,2025-01-20,Pahal Mody,Motor Assembly,1501.13,2025-07-22,Placeat nihil reprehenderit in temporibus distinctio doloremque blanditiis molestias totam delectus iste optio.
+90BF3EA1,BIKE0063,2025-07-19,Routine,2025-01-23,Vedika Zacharia,Sensors,1806.31,2026-01-15,Consectetur quisquam iure enim dolores porro ratione.
+59B14C5A,BIKE0063,2026-01-15,Routine,2025-07-19,Guneet Bassi,None,4949.59,2026-07-14,Laudantium placeat incidunt error reprehenderit inventore fuga.
+587F1F35,BIKE0064,2024-04-20,Routine,,Victor Sodhi,Sensors,4167.61,2024-10-17,Excepturi enim magni saepe rem minus soluta provident.
+8A124021,BIKE0064,2024-10-17,Routine,2024-04-20,Idika Sekhon,Motor Assembly,4705.34,2025-04-15,Quam occaecati ad impedit voluptas ipsa ut reprehenderit veniam est ullam veniam natus.
+E7ED56A0,BIKE0064,2025-04-15,Routine,2024-10-17,Atharv Batta,Sensors,4668.53,2025-10-12,Alias cum ex nobis ex sapiente exercitationem nemo nisi autem voluptatibus.
+04B6F0A0,BIKE0064,2025-10-12,Routine,2025-04-15,Indira Butala,Battery Pack,1638.38,2026-04-10,Voluptates sint officiis fugiat voluptas quam adipisci minima.
+D060BAC8,BIKE0064,2026-04-10,Routine,2025-10-12,Hardik Chowdhury,Battery Pack,3555.74,2026-10-07,Illo ipsam corporis reprehenderit facilis magni suscipit minima in in officia asperiores inventore dignissimos.
+CFD6EA91,BIKE0065,2023-08-17,Routine,,Yashvi Lanka,Wiring,3105.39,2024-02-13,In repellendus molestiae voluptate occaecati atque repudiandae.
+F43EE1AC,BIKE0065,2024-02-13,Routine,2023-08-17,Mohammed Agarwal,Wiring,2393.51,2024-08-11,Repellendus maiores unde amet nihil corrupti.
+D1280E97,BIKE0065,2024-08-11,Routine,2024-02-13,Bhavini Upadhyay,Motor Assembly,4303.77,2025-02-07,Nesciunt repellendus doloribus libero debitis accusantium est atque id cumque.
+0A8E0D83,BIKE0065,2025-02-07,Routine,2024-08-11,Hardik Bhardwaj,Motor Assembly,2603.96,2025-08-06,Assumenda fugit vel atque voluptatibus molestias iusto incidunt quibusdam ducimus placeat.
+3501C5AD,BIKE0065,2025-08-06,Routine,2025-02-07,Jeet Iyer,Motor Assembly,1007.38,2026-02-02,Ea asperiores aspernatur doloribus corrupti magnam minima tempora.
+88573952,BIKE0065,2026-02-02,Routine,2025-08-06,Frederick Sekhon,Battery Pack,1177.95,2026-08-01,Explicabo vitae ipsum quod optio eligendi sit inventore.
+B374DEE5,BIKE0066,2023-02-05,Routine,,Jason Batta,Sensors,2883.16,2023-08-04,Similique voluptas optio eius cum magni modi sapiente labore aliquam sit mollitia itaque.
+3322D487,BIKE0066,2023-08-04,Routine,2023-02-05,Netra Dyal,Motor Assembly,1645.18,2024-01-31,Rem vero sunt eum assumenda tempora eius labore unde quod.
+F5EF13A1,BIKE0066,2024-01-31,Routine,2023-08-04,Ishani Pillai,Wiring,2682.08,2024-07-29,Assumenda error odit occaecati quo ex quam.
+F54A5AA7,BIKE0066,2024-07-29,Routine,2024-01-31,Henry Bala,Battery Pack,3908.12,2025-01-25,Officia repellendus odio laboriosam ipsa sint eveniet dolore accusamus a aut beatae neque.
+F23712DD,BIKE0066,2025-01-25,Routine,2024-07-29,Laban Chacko,Sensors,1978.01,2025-07-24,Suscipit doloremque quis provident voluptatum neque corrupti perferendis voluptatem suscipit voluptatum earum.
+444CD318,BIKE0066,2025-07-24,Routine,2025-01-25,Wishi Vaidya,Battery Pack,2144.25,2026-01-20,Ab expedita aperiam porro non eveniet rem blanditiis voluptas.
+3334A018,BIKE0066,2026-01-20,Routine,2025-07-24,Pooja Chand,Wiring,1708.61,2026-07-19,Illum dicta ipsum dolorem distinctio beatae fugiat iste ea facilis recusandae molestias.
+F6C89493,BIKE0067,2023-06-15,Routine,,Karan Dugar,None,1047.21,2023-12-12,Blanditiis qui ut asperiores voluptates hic pariatur cum.
+D539C397,BIKE0067,2023-12-12,Routine,2023-06-15,Ayushman Chatterjee,Sensors,2431.95,2024-06-09,Accusamus fuga in tempora dolorum voluptatibus maxime eligendi corporis.
+F0D2C515,BIKE0067,2024-06-09,Routine,2023-12-12,Quincy Rastogi,Motor Assembly,1242.74,2024-12-06,Harum ut voluptatibus natus dolorem beatae.
+380A8452,BIKE0067,2024-12-06,Routine,2024-06-09,Jasmit Tata,None,2878.46,2025-06-04,Quae tempore optio ullam repudiandae dolorum inventore repudiandae ab autem sed ullam ipsam.
+7F1B2049,BIKE0067,2025-06-04,Routine,2024-12-06,Chandresh Mittal,None,2380.23,2025-12-01,Ipsam nostrum corrupti ipsam odit vel minima repellendus.
+E6232DE3,BIKE0067,2025-12-01,Routine,2025-06-04,Avni Apte,Battery Pack,1219.13,2026-05-30,Tempora sit aliquid minima eligendi doloribus.
+A3A87D06,BIKE0068,2023-08-07,Routine,,Wridesh Saran,Battery Pack,4108.18,2024-02-03,Doloribus repudiandae debitis reiciendis quia recusandae.
+F59A5EBB,BIKE0068,2023-11-08,Repair,2023-08-07,Shivani Grover,Wiring,6342.43,2024-05-06,Ullam error repellat dicta eum aut optio id.
+570AD3C9,BIKE0068,2024-02-03,Routine,2023-11-08,Rehaan Pal,Motor Assembly,1648.3,2024-08-01,Itaque rerum nemo laboriosam reprehenderit ea iste aperiam animi voluptate similique.
+5E536DE2,BIKE0068,2024-07-12,Repair,2024-02-03,Aadhya Mani,Motor Assembly,1820.46,2025-01-08,Temporibus illo alias at voluptatem minus unde voluptatem repellat.
+C404BEA4,BIKE0068,2024-08-01,Routine,2024-07-12,Chatura Gulati,Motor Assembly,3866.58,2025-01-28,Cupiditate porro inventore nemo atque eum voluptate minima quibusdam beatae unde animi quod.
+A4FD012C,BIKE0068,2025-01-28,Routine,2024-08-01,Chaitanya Pal,Sensors,3166.57,2025-07-27,Deserunt est consectetur quidem impedit accusantium ducimus optio.
+6D04E4DD,BIKE0068,2025-06-11,Repair,2025-01-28,Devansh Rajagopal,None,14670.14,2025-12-08,Officia saepe corporis nesciunt sint quia dignissimos exercitationem sed modi.
+F58D2C8B,BIKE0068,2025-07-27,Routine,2025-06-11,Kiaan Dhar,Motor Assembly,1595.63,2026-01-23,Velit ullam illo blanditiis deserunt minus.
+A95917F9,BIKE0068,2026-01-23,Routine,2025-07-27,Ryan Dhawan,None,1816.92,2026-07-22,Illum aut repellendus sed rerum officiis eaque earum sapiente tenetur excepturi.
+56C8EA41,BIKE0069,2022-01-08,Routine,,Girish Sarin,Battery Pack,3984.31,2022-07-07,Eius molestiae saepe eveniet iste soluta alias perspiciatis laudantium aut tempora ducimus aliquid.
+A9CCA863,BIKE0069,2022-07-07,Routine,2022-01-08,Chatresh Dhingra,Sensors,1832.44,2023-01-03,Magni autem corrupti fugiat at fugiat odit.
+C8BE17FF,BIKE0069,2023-01-03,Routine,2022-07-07,Yuvraj Srivastava,Motor Assembly,1974.03,2023-07-02,Porro reprehenderit incidunt eos officia fugit cum.
+290655F6,BIKE0069,2023-07-02,Routine,2023-01-03,Qarin Puri,Battery Pack,3116.9,2023-12-29,Ad explicabo impedit animi recusandae itaque.
+0B7E6E41,BIKE0069,2023-07-26,Repair,2023-07-02,Urvashi Raman,Battery Pack,4499.46,2024-01-22,Nesciunt dolores inventore deserunt et dolore placeat id perspiciatis veniam qui exercitationem explicabo.
+40D48E7D,BIKE0069,2023-12-29,Routine,2023-07-26,Sachi Keer,Motor Assembly,4014.04,2024-06-26,Ipsam nulla laborum autem nemo mollitia dicta quos inventore quod.
+F8A25C3C,BIKE0069,2024-04-30,Repair,2023-12-29,Advaith Goswami,None,4706.77,2024-10-27,Accusamus repudiandae asperiores similique sed quisquam natus.
+75075AB4,BIKE0069,2024-06-26,Routine,2024-04-30,Amruta D’Alia,Wiring,2116.21,2024-12-23,Architecto dolorum deleniti recusandae voluptate at rerum voluptates laboriosam minima.
+52C85EAB,BIKE0069,2024-12-23,Routine,2024-06-26,Nachiket Deol,Sensors,3893.64,2025-06-21,Aliquid asperiores tenetur similique alias autem nemo aperiam magnam eos.
+932B2E9C,BIKE0069,2025-06-21,Routine,2024-12-23,Kai Setty,None,1590.85,2025-12-18,Deserunt ipsa ad possimus aperiam incidunt illo similique nam.
+95F7E695,BIKE0069,2025-12-18,Routine,2025-06-21,Chavvi Chadha,Motor Assembly,1418.03,2026-06-16,Eveniet dolores sint molestiae sint tempora quaerat nesciunt expedita.
+E089240B,BIKE0070,2021-09-12,Routine,,Kashvi Thaker,None,3890.1,2022-03-11,Saepe ad sit voluptatum voluptas suscipit nulla vitae maxime.
+4EF3757C,BIKE0070,2022-03-11,Routine,2021-09-12,Mohammed Grewal,Battery Pack,4008.51,2022-09-07,Quibusdam tenetur ullam est impedit quo ea deleniti dolore consequuntur inventore.
+2C6C4D07,BIKE0070,2022-09-07,Routine,2022-03-11,Nachiket Shere,Wiring,4166.28,2023-03-06,Ducimus alias maiores quam dolorem sunt voluptates temporibus quidem dolorum optio tempore.
+DB2F551E,BIKE0070,2023-03-06,Routine,2022-09-07,Dominic Sankar,None,4228.52,2023-09-02,Totam labore eaque aperiam id assumenda ut omnis iusto nostrum provident quos odio.
+CA764D40,BIKE0070,2023-09-02,Routine,2023-03-06,Vasatika Shanker,Wiring,3376.29,2024-02-29,Deserunt ad quibusdam occaecati nemo quasi sapiente veritatis optio.
+C516FC89,BIKE0070,2024-02-29,Routine,2023-09-02,Watika Arora,Battery Pack,2104.09,2024-08-27,Dolores possimus tempore iusto incidunt et accusamus aut aut.
+A85AA569,BIKE0070,2024-08-27,Routine,2024-02-29,Tanmayi Mohan,Sensors,2510.38,2025-02-23,Tenetur quae quam cumque provident sit facilis deleniti tenetur sit maxime quam.
+4BF225E3,BIKE0070,2025-02-23,Routine,2024-08-27,Champak Sanghvi,Sensors,3964.16,2025-08-22,Iste doloribus quasi labore voluptate veniam provident impedit repellat debitis maxime natus.
+576A7DCB,BIKE0070,2025-08-22,Routine,2025-02-23,Rajeshri Kapadia,Sensors,3013.69,2026-02-18,Minima officiis quas a maiores ratione in expedita.
+359E6756,BIKE0070,2026-02-18,Routine,2025-08-22,Libni Venkataraman,Battery Pack,2107.07,2026-08-17,Sequi praesentium at rem eveniet harum.
+9F35BFF0,BIKE0071,2023-11-19,Routine,,Manya Bumb,Sensors,4384.32,2024-05-17,Delectus necessitatibus dignissimos excepturi nostrum minima ex distinctio sequi facere.
+39AB16B7,BIKE0071,2024-05-17,Routine,2023-11-19,Riya Apte,Battery Pack,4789.46,2024-11-13,Debitis id optio dignissimos hic quasi aliquam distinctio nisi quam.
+27D8529D,BIKE0071,2024-11-13,Routine,2024-05-17,Ria Seshadri,Motor Assembly,1426.6,2025-05-12,Eveniet adipisci facilis eveniet perspiciatis nulla voluptates.
+CAE142D2,BIKE0071,2025-05-12,Routine,2024-11-13,Kashish Wali,Motor Assembly,4919.96,2025-11-08,Adipisci nisi quo harum quisquam quaerat enim deleniti recusandae aliquam optio.
+67448BB9,BIKE0071,2025-11-08,Routine,2025-05-12,Dayamai Vig,Motor Assembly,3680.46,2026-05-07,Sint vero esse atque molestiae esse ad molestias ipsa quos rerum similique recusandae.
+746E3C3C,BIKE0071,2026-05-07,Routine,2025-11-08,Varsha Dada,Battery Pack,3675.07,2026-11-03,Velit aliquid accusantium sequi quaerat reprehenderit.
+9BAF421E,BIKE0072,2021-11-29,Routine,,Chandani Mitter,Sensors,1034.15,2022-05-28,Error qui tempora nesciunt laborum recusandae nulla libero.
+AF4A2702,BIKE0072,2022-05-28,Routine,2021-11-29,Qabil Gandhi,Motor Assembly,3675.58,2022-11-24,Molestiae nisi officiis temporibus nesciunt eius.
+73C57504,BIKE0072,2022-11-24,Routine,2022-05-28,Wyatt Narain,None,3268.76,2023-05-23,Doloremque corrupti illum excepturi quaerat molestiae sit.
+122C49D6,BIKE0072,2023-05-23,Routine,2022-11-24,Yutika Sandal,Wiring,1731.21,2023-11-19,Ipsum provident expedita incidunt libero non laudantium corrupti similique harum.
+BFDB9B07,BIKE0072,2023-11-19,Routine,2023-05-23,Adweta Sehgal,None,4646.21,2024-05-17,Odit nesciunt quam in dolore numquam iste aspernatur.
+AFB04912,BIKE0072,2024-05-17,Routine,2023-11-19,Viraj Bains,Motor Assembly,2274.26,2024-11-13,Eius id iure animi doloribus reiciendis.
+21A13E72,BIKE0072,2024-11-13,Routine,2024-05-17,Veda Sarkar,Sensors,1727.66,2025-05-12,Rerum qui porro temporibus reiciendis vero alias vero.
+EA97F717,BIKE0072,2025-05-12,Routine,2024-11-13,Jagat Randhawa,None,3266.37,2025-11-08,Illo officia dolore nostrum animi neque esse doloribus suscipit iusto omnis earum alias.
+65FDE365,BIKE0072,2025-11-08,Routine,2025-05-12,Ganga Bhardwaj,None,2579.24,2026-05-07,Accusamus reiciendis rerum enim modi nihil aut eius.
+52D2E48E,BIKE0072,2026-05-07,Routine,2025-11-08,Abeer Bose,Sensors,3770.18,2026-11-03,Facere repellendus officia ratione pariatur aliquid quos.
+B8F3F83D,BIKE0073,2025-06-25,Routine,,Ira Grover,Wiring,4032.13,2025-12-22,Totam ab vitae nulla dolorum porro praesentium qui at explicabo nisi fuga illo.
+C241F344,BIKE0073,2025-12-22,Routine,2025-06-25,Amaira Sibal,Battery Pack,2211.04,2026-06-20,Quaerat nam soluta sapiente sequi omnis consectetur.
+9FEC6731,BIKE0074,2023-07-31,Routine,,Matthew Tandon,None,1558.57,2024-01-27,Inventore sint possimus aperiam nesciunt in non eaque accusantium earum.
+89F7B8B3,BIKE0074,2024-01-27,Routine,2023-07-31,Indali Minhas,Sensors,4646.77,2024-07-25,Accusamus culpa dolore distinctio odio ratione distinctio esse.
+D36F663B,BIKE0074,2024-07-25,Routine,2024-01-27,Yoshita Dar,Battery Pack,3406.4,2025-01-21,Facere quibusdam nihil aut exercitationem accusamus enim.
+C03556E4,BIKE0074,2025-01-21,Routine,2024-07-25,Ekansh Sahota,Wiring,4697.59,2025-07-20,Vero aliquid dolorum omnis vel quas recusandae explicabo et id illum dolorem.
+F2F7265B,BIKE0074,2025-07-20,Routine,2025-01-21,Amara Bir,Battery Pack,2580.95,2026-01-16,Consectetur velit culpa pariatur praesentium esse quis fuga alias ab debitis molestiae.
+C63029D3,BIKE0074,2026-01-16,Routine,2025-07-20,Lucky Rattan,Wiring,4926.46,2026-07-15,Molestias minima maxime similique odit distinctio recusandae a eos.
+B3E5DCE5,BIKE0075,2023-08-31,Routine,,Ati Butala,None,2172.66,2024-02-27,Quidem sapiente placeat ea quos error quam quae distinctio aliquam cum aliquam qui.
+62ADA639,BIKE0075,2024-02-27,Routine,2023-08-31,George Mann,Wiring,1792.3,2024-08-25,Voluptas dicta ullam quidem necessitatibus laborum dicta voluptatem.
+0A024990,BIKE0075,2024-08-25,Routine,2024-02-27,Abdul Mishra,Battery Pack,1539.84,2025-02-21,Laudantium magni praesentium hic voluptatem nemo nisi quibusdam quod nulla.
+0C91C9A1,BIKE0075,2025-02-21,Routine,2024-08-25,Sudiksha Nair,Battery Pack,2532.46,2025-08-20,Suscipit quod ipsum veritatis fugit ea tempore recusandae.
+89189BE7,BIKE0075,2025-08-20,Routine,2025-02-21,Varenya Oak,Sensors,3597.16,2026-02-16,Officiis quibusdam rem veritatis nihil quaerat commodi.
+40EC443E,BIKE0075,2026-02-16,Routine,2025-08-20,Sara Nazareth,Battery Pack,3498.62,2026-08-15,Itaque aut neque quis inventore ad ullam.
+9F4EEAC5,BIKE0076,2024-08-18,Routine,,Turvi Subramanian,Wiring,1123.49,2025-02-14,Alias laborum nam nam possimus praesentium illo eum architecto tempora.
+9B441B39,BIKE0076,2025-02-14,Routine,2024-08-18,Amruta Kamdar,Wiring,2944.74,2025-08-13,Recusandae nam debitis officiis ipsum tenetur earum facere perferendis rerum mollitia aspernatur ea.
+BDCD6B01,BIKE0076,2025-08-13,Routine,2025-02-14,Nimrat Divan,Wiring,2935.76,2026-02-09,Ullam deleniti doloremque earum dignissimos rem corporis quod asperiores tempora voluptas.
+7AA36B48,BIKE0076,2026-02-09,Routine,2025-08-13,Radha Dasgupta,Wiring,3572.09,2026-08-08,Aperiam cupiditate magni neque magnam eius sunt quia accusamus veritatis possimus a.
+16433B48,BIKE0077,2024-11-08,Routine,,Ekaja Ramachandran,Battery Pack,2935.7,2025-05-07,Repellat ad dolorem corporis adipisci commodi occaecati libero error saepe eligendi.
+649C5DE0,BIKE0077,2025-03-28,Repair,2024-11-08,Aarna Gokhale,Motor Assembly,6824.12,2025-09-24,Expedita perspiciatis tenetur quas eaque nihil illo ipsa labore distinctio.
+A3801502,BIKE0077,2025-05-07,Routine,2025-03-28,Ria Agate,None,2036.21,2025-11-03,Iure id ex dolorum eum eaque.
+D2928497,BIKE0077,2025-11-03,Routine,2025-05-07,Upkaar Mane,Motor Assembly,1941.37,2026-05-02,Magnam molestias alias vel sequi officiis.
+890A9830,BIKE0077,2026-05-02,Routine,2025-11-03,Devansh Bhasin,Sensors,3613.78,2026-10-29,Officia quaerat officia eos illum ducimus mollitia reprehenderit tenetur.
+131623EE,BIKE0078,2023-06-14,Routine,,Aahana Sarkar,None,2337.35,2023-12-11,Accusamus fugit id facere doloribus autem atque perferendis est in.
+FEC744C9,BIKE0078,2023-12-11,Routine,2023-06-14,Yatin Lala,Motor Assembly,4017.38,2024-06-08,Ipsam occaecati amet qui dicta repudiandae dignissimos optio pariatur distinctio ea amet.
+1260E6C4,BIKE0078,2024-06-08,Routine,2023-12-11,Niharika Kashyap,Sensors,1586.75,2024-12-05,Minus mollitia molestiae saepe iure dicta ratione aspernatur modi veniam cum deleniti.
+265DE336,BIKE0078,2024-10-03,Repair,2024-06-08,Faris Comar,Motor Assembly,13738.53,2025-04-01,Iste similique ipsum autem voluptas quidem tempora magnam id.
+B29B8AD4,BIKE0078,2024-12-05,Routine,2024-10-03,Mahika Dixit,None,3948.63,2025-06-03,Illo fugit quidem nesciunt earum maxime quibusdam at officia sunt molestias ullam.
+2AFAB06D,BIKE0078,2024-12-23,Repair,2024-12-05,Ojas Edwin,None,5591.79,2025-06-21,Asperiores quidem est nobis nesciunt doloremque quam mollitia mollitia blanditiis omnis deserunt sed.
+7FC010F6,BIKE0078,2025-03-23,Repair,2024-12-23,Vihaan Ahluwalia,Motor Assembly,6997.23,2025-09-19,Molestias mollitia ratione eveniet dignissimos est dolore accusamus fugit perspiciatis corrupti.
+E59BE6DA,BIKE0078,2025-06-03,Routine,2025-03-23,Nitara Jayaraman,Motor Assembly,4623.71,2025-11-30,Omnis libero magnam doloribus maxime ut illo est accusantium quibusdam autem dolorum.
+D487C481,BIKE0078,2025-11-30,Routine,2025-06-03,Jasmit Sood,Battery Pack,1699.7,2026-05-29,Optio fugiat esse nemo distinctio voluptate voluptas deleniti culpa ratione error.
+D862B2D0,BIKE0079,2021-08-26,Routine,,Onveer Mangal,Battery Pack,1138.23,2022-02-22,Repellendus iusto autem ipsam in ex fugiat modi excepturi debitis ipsam.
+0CD367BA,BIKE0079,2022-02-22,Routine,2021-08-26,Urmi Muni,None,4813.82,2022-08-21,Maxime asperiores facilis atque omnis soluta.
+FABFCFC0,BIKE0079,2022-08-21,Routine,2022-02-22,Girindra Ganesh,Battery Pack,4516.89,2023-02-17,Laboriosam unde magni harum odio aliquid animi nulla optio nemo aperiam.
+220E42BD,BIKE0079,2023-02-17,Routine,2022-08-21,Chatura Mukhopadhyay,Motor Assembly,4790.29,2023-08-16,Atque commodi at excepturi dolorum pariatur ducimus.
+B87DF0EC,BIKE0079,2023-08-16,Routine,2023-02-17,Chanchal Thaker,Wiring,4802.25,2024-02-12,Quisquam repellendus sapiente quasi debitis ab porro soluta totam repudiandae expedita.
+3CF75B5D,BIKE0079,2024-02-12,Routine,2023-08-16,Vyanjana Tara,Sensors,2534.52,2024-08-10,Soluta minus alias aliquid repellendus officia similique veritatis ducimus corporis excepturi aspernatur provident.
+1AF3066A,BIKE0079,2024-08-10,Routine,2024-02-12,Faras Bava,None,1722.08,2025-02-06,Ullam dolore voluptatem ad at minima quibusdam.
+8E601AE6,BIKE0079,2025-02-06,Routine,2024-08-10,Zilmil Bail,Sensors,3544.59,2025-08-05,Assumenda omnis hic quae fugit consequuntur.
+B1848781,BIKE0079,2025-08-05,Routine,2025-02-06,Divya Solanki,Battery Pack,4602.24,2026-02-01,Eaque voluptatem sint atque explicabo cum modi rem dolores minima.
+D0BBCA54,BIKE0079,2026-02-01,Routine,2025-08-05,Jack Ratta,None,2665.05,2026-07-31,Sequi laboriosam dolore molestiae veritatis cupiditate natus.
+2605E6ED,BIKE0080,2023-05-12,Routine,,Nikita Dutta,None,2645.47,2023-11-08,Veritatis quis corrupti tenetur ut optio eligendi qui blanditiis.
+9913EBC7,BIKE0080,2023-08-07,Repair,2023-05-12,Chavvi Nagy,Sensors,4204.81,2024-02-03,Magnam voluptates veritatis cumque et cum excepturi ipsum aliquid.
+07F7AD2F,BIKE0080,2023-11-08,Routine,2023-08-07,Benjamin Lalla,None,4000.59,2024-05-06,Neque nemo recusandae sunt ratione magni earum repudiandae ullam.
+97BB879B,BIKE0080,2024-03-14,Repair,2023-11-08,Vedika Prabhakar,Motor Assembly,10031.65,2024-09-10,Earum libero porro itaque culpa quis.
+B26F1A88,BIKE0080,2024-05-06,Routine,2024-03-14,Indira Goswami,Wiring,4629.78,2024-11-02,Suscipit architecto dignissimos perferendis labore nobis a ducimus hic ipsa sint ad.
+185E45AC,BIKE0080,2024-11-02,Routine,2024-05-06,Krishna Sarna,Motor Assembly,3325.76,2025-05-01,Occaecati est cum aliquam dolore sunt molestias vero unde eos alias.
+242D60D6,BIKE0080,2025-05-01,Routine,2024-11-02,Keya Buch,None,1812.64,2025-10-28,Dolorem impedit minus at id nesciunt distinctio consequuntur provident quia.
+FFC70498,BIKE0080,2025-08-03,Repair,2025-05-01,Kabir Narasimhan,Sensors,2992.46,2026-01-30,Rerum alias fugit nam suscipit unde.
+BCBD0E09,BIKE0080,2025-10-28,Routine,2025-08-03,Eshana Chokshi,Battery Pack,3236.05,2026-04-26,Itaque fugit eum deserunt aut modi voluptate.
+30F35AB0,BIKE0080,2026-04-26,Routine,2025-10-28,Samarth Cheema,Battery Pack,2276.89,2026-10-23,Officiis magnam explicabo blanditiis ad culpa voluptatem repudiandae.
+CF1E8B22,BIKE0081,2025-03-14,Repair,,Upma Comar,None,1312.51,2025-09-10,Quos error error deserunt quos ipsa fuga ut possimus adipisci.
+6D453587,BIKE0081,2025-03-21,Repair,2025-03-14,Bhavya Oak,Battery Pack,5035.27,2025-09-17,Porro illo laboriosam deserunt praesentium expedita vel.
+89532920,BIKE0081,2025-06-27,Routine,2025-03-21,Vrinda Bansal,Battery Pack,2272.41,2025-12-24,Vero nobis vero corporis fugiat laborum neque hic provident perspiciatis provident explicabo.
+7B086DD9,BIKE0081,2025-07-29,Repair,2025-06-27,Mohammed Parikh,Battery Pack,13506.36,2026-01-25,Velit voluptas eum repudiandae molestias minima dolore neque soluta nihil facere velit.
+B86F387C,BIKE0081,2025-12-24,Routine,2025-07-29,Ishanvi Chaudhari,Sensors,4407.35,2026-06-22,Dignissimos ipsa similique libero quasi cum.
+622BEA8F,BIKE0082,2022-04-17,Routine,,Hemangini Choudhury,Battery Pack,3010.33,2022-10-14,Ea aperiam placeat quo sequi sequi voluptatibus veritatis.
+927D2B25,BIKE0082,2022-10-14,Routine,2022-04-17,Jason Shukla,Battery Pack,3818.8,2023-04-12,Quia numquam aut quae debitis in recusandae adipisci voluptatem quia.
+7C811F44,BIKE0082,2023-04-12,Routine,2022-10-14,Alka Bala,None,3600.75,2023-10-09,Ullam dolores nostrum suscipit nihil nulla eius.
+D6D08085,BIKE0082,2023-10-09,Repair,2023-04-12,Champak Bahri,Battery Pack,5187.08,2024-04-06,Nostrum repellendus velit inventore nobis eos voluptatum in tempora.
+716521EA,BIKE0082,2023-12-25,Repair,2023-10-09,Viraj Ghose,Battery Pack,9656.39,2024-06-22,Cupiditate doloribus sapiente modi dolorem molestias blanditiis sapiente maxime debitis dolor cumque maxime.
+9173721C,BIKE0082,2024-04-06,Routine,2023-12-25,Dayita Kara,None,3075.02,2024-10-03,Iste provident veritatis a quia saepe nesciunt aliquid optio nesciunt consequuntur.
+C0456D04,BIKE0082,2024-10-03,Routine,2024-04-06,Shravya Virk,Motor Assembly,1353.02,2025-04-01,Maiores aut sunt cupiditate non cumque.
+6158B0E3,BIKE0082,2025-04-01,Routine,2024-10-03,Balhaar Banerjee,Wiring,4812.63,2025-09-28,Asperiores possimus ipsa exercitationem dolore id recusandae quisquam error quia.
+3540BF21,BIKE0082,2025-09-28,Routine,2025-04-01,Simon Dara,Sensors,2780.62,2026-03-27,Praesentium eius ipsum vero inventore omnis.
+029167C2,BIKE0082,2026-03-27,Routine,2025-09-28,Ayushman Sidhu,Wiring,4514.2,2026-09-23,Nesciunt explicabo aut maxime nemo rerum reprehenderit fuga excepturi perspiciatis officiis animi blanditiis.
+161553EA,BIKE0083,2023-02-04,Routine,,Upadhriti Bahri,None,2450.24,2023-08-03,Atque inventore voluptatibus repellat repellat perspiciatis maxime.
+AEF09CC3,BIKE0083,2023-05-17,Repair,2023-02-04,Tristan Char,Battery Pack,1084.61,2023-11-13,Vero praesentium quam excepturi pariatur quod necessitatibus ipsa tempora autem quo nam error.
+8B4EAAFA,BIKE0083,2023-08-03,Routine,2023-05-17,Sai Subramanian,Motor Assembly,4333.86,2024-01-30,Alias quia tempora veniam necessitatibus iure maiores ipsa doloribus architecto omnis.
+56C00350,BIKE0083,2024-01-30,Routine,2023-08-03,Maya Rama,Motor Assembly,2647.89,2024-07-28,Alias tempora harum ex minus nihil blanditiis distinctio temporibus perferendis aperiam.
+D7BF79A1,BIKE0083,2024-07-28,Routine,2024-01-30,Rudra Comar,Wiring,1953.95,2025-01-24,Ratione quis delectus perspiciatis nemo quasi.
+2F58C938,BIKE0083,2024-11-23,Repair,2024-07-28,Turvi Comar,Motor Assembly,12918.45,2025-05-22,Cupiditate ipsa eius provident vero quam quas asperiores suscipit ullam dicta.
+EB723B09,BIKE0083,2024-12-12,Repair,2024-11-23,Bimala Suresh,Wiring,12794.81,2025-06-10,Voluptate modi aperiam totam ducimus quam.
+68E16760,BIKE0083,2025-01-24,Routine,2024-12-12,Sneha Mall,Wiring,1893.46,2025-07-23,Voluptates ipsam iste praesentium eum iste officia.
+FC2F2D60,BIKE0083,2025-07-23,Routine,2025-01-24,Idika Krishnan,Battery Pack,1057.2,2026-01-19,Hic quibusdam repellendus nesciunt doloremque deserunt nemo impedit illo incidunt officia.
+312273DD,BIKE0083,2026-01-19,Routine,2025-07-23,Nikita Uppal,None,4007.44,2026-07-18,Nemo sunt consequatur mollitia vel hic explicabo doloribus suscipit consectetur aspernatur illo aut labore.
+EF813339,BIKE0084,2025-11-08,Routine,,Harrison Kale,Sensors,4225.53,2026-05-07,Occaecati cupiditate aut aperiam quaerat ea accusantium.
+6163CFC3,BIKE0084,2026-05-07,Routine,2025-11-08,Saksham Nagar,Sensors,2147.0,2026-11-03,Tenetur reprehenderit id doloremque dolore a quas sint.
+0D639D9F,BIKE0085,2024-02-03,Routine,,Mugdha Reddy,Wiring,4269.75,2024-08-01,Labore sapiente aut ipsa praesentium a suscipit.
+E994DCE1,BIKE0085,2024-08-01,Routine,2024-02-03,Bhavani Mandal,Wiring,2353.72,2025-01-28,Esse nam repellat quam ab non.
+45370E9D,BIKE0085,2025-01-28,Routine,2024-08-01,Theodore Kurian,Sensors,3882.06,2025-07-27,Nisi impedit libero libero quidem facilis autem soluta sequi consequatur accusantium.
+874F710B,BIKE0085,2025-07-27,Routine,2025-01-28,Bhavani Pingle,Battery Pack,1302.59,2026-01-23,Officiis omnis assumenda vitae velit velit molestiae.
+1A629875,BIKE0085,2026-01-23,Routine,2025-07-27,Champak Khatri,Wiring,4481.51,2026-07-22,Quidem reprehenderit omnis possimus ad ex dolorum.
+4EA69B2E,BIKE0086,2024-12-05,Repair,,Faraj Pall,None,2595.51,2025-06-03,A labore autem aspernatur expedita eaque dolorem consequuntur.
+E88689C9,BIKE0086,2025-01-30,Repair,2024-12-05,Caleb Mutti,Battery Pack,14711.24,2025-07-29,Animi commodi iure rerum amet omnis sed.
+600FB5CD,BIKE0086,2025-02-06,Repair,2025-01-30,Fiyaz Sastry,Sensors,13293.24,2025-08-05,Eum adipisci vel consequuntur voluptatibus ipsum qui doloribus similique.
+54C7D4AE,BIKE0086,2025-06-13,Repair,2025-02-06,Abeer Anne,Motor Assembly,8871.85,2025-12-10,Tempore nihil optio ullam ullam odit placeat.
+EB257DA3,BIKE0086,2025-07-29,Routine,2025-06-13,Arjun D’Alia,None,1458.8,2026-01-25,Ducimus amet inventore autem voluptate ducimus exercitationem assumenda ab placeat eius perspiciatis nulla.
+FB626360,BIKE0086,2026-01-25,Routine,2025-07-29,Pooja Butala,Motor Assembly,2953.52,2026-07-24,Aspernatur quam nostrum repellat sequi molestiae rem cupiditate.
+6A7228AC,BIKE0087,2022-07-11,Routine,,Urmi Pandya,None,2194.07,2023-01-07,Maiores vel maiores in sapiente voluptatibus ea.
+CC948736,BIKE0087,2023-01-07,Routine,2022-07-11,Oliver Naik,Motor Assembly,2193.03,2023-07-06,Ex sit aut ratione eveniet doloremque distinctio quas vel unde.
+0D46E323,BIKE0087,2023-07-06,Routine,2023-01-07,Charita Shankar,None,3908.6,2024-01-02,Voluptas suscipit dolorum quo sit similique ab iste repellat incidunt.
+B0804050,BIKE0087,2023-11-20,Repair,2023-07-06,Zilmil Setty,Sensors,4505.17,2024-05-18,Cum repellat fugiat incidunt ullam explicabo occaecati eos occaecati assumenda iusto architecto.
+7455E93D,BIKE0087,2024-01-02,Routine,2023-11-20,Tanveer Raja,Motor Assembly,3236.25,2024-06-30,Aliquam doloribus nam tenetur ullam ratione velit dolorum sint ex dignissimos cumque quisquam.
+ABE0726E,BIKE0087,2024-06-30,Routine,2024-01-02,Oliver Barad,Motor Assembly,4604.93,2024-12-27,Odit tempore earum quidem explicabo cumque porro voluptatum.
+D78C9F62,BIKE0087,2024-12-27,Routine,2024-06-30,Samuel Ben,Sensors,1547.42,2025-06-25,Illo reiciendis repellendus magnam blanditiis accusamus placeat neque.
+39891AE7,BIKE0087,2025-01-22,Repair,2024-12-27,Elijah Kibe,Sensors,13125.35,2025-07-21,Officia similique est numquam architecto sint maxime ad.
+AD246107,BIKE0087,2025-06-25,Routine,2025-01-22,Patrick Agate,Motor Assembly,4103.53,2025-12-22,Consequuntur occaecati quisquam reprehenderit vero minus harum recusandae rerum rerum modi dolorum.
+BE38B60E,BIKE0087,2025-12-22,Routine,2025-06-25,Pranav Merchant,None,2196.38,2026-06-20,Quaerat quis quod repellendus inventore veritatis commodi natus veritatis reiciendis placeat accusantium perspiciatis.
+97630B38,BIKE0088,2025-05-30,Routine,,Andrew Bala,Motor Assembly,2275.46,2025-11-26,At ex consectetur expedita veniam adipisci corporis libero.
+C81081F6,BIKE0088,2025-08-07,Repair,2025-05-30,Hritik Luthra,Wiring,9621.67,2026-02-03,Nesciunt voluptatibus dolor corporis nobis atque iure minus distinctio exercitationem facilis temporibus voluptatum.
+BF4F125C,BIKE0088,2025-10-07,Repair,2025-08-07,Gautami Bhavsar,None,3377.98,2026-04-05,Dolorem sequi atque ab eius aliquam a minus minus nesciunt unde placeat unde.
+00ED2C61,BIKE0088,2025-11-26,Routine,2025-10-07,Sachi Boase,Wiring,2401.68,2026-05-25,Porro hic corrupti accusamus error quo consequatur quia fugiat aliquam minus.
+E9AB439F,BIKE0089,2024-08-24,Routine,,Neelima Suresh,Sensors,3686.9,2025-02-20,Deleniti mollitia repudiandae totam nihil laborum at tenetur.
+02CD901E,BIKE0089,2025-02-20,Routine,2024-08-24,Kiaan Hegde,Motor Assembly,1625.51,2025-08-19,Velit reprehenderit deleniti ratione delectus consequuntur est dolor incidunt.
+2B63C3C3,BIKE0089,2025-05-31,Repair,2025-02-20,Ayaan Saini,Battery Pack,11066.61,2025-11-27,Iste fugit provident dolor ab minima enim earum quas eveniet.
+2AF3C4C1,BIKE0089,2025-08-19,Repair,2025-05-31,Wridesh Wason,Wiring,5311.35,2026-02-15,Minima nemo ex nostrum eaque a distinctio dolorem possimus distinctio pariatur corporis sapiente.
+A1FC64D7,BIKE0089,2025-09-03,Repair,2025-08-19,Ekanta Seshadri,Sensors,6359.43,2026-03-02,Dicta ratione nihil cum nemo reiciendis libero aspernatur expedita modi.
+A675EA74,BIKE0089,2026-02-15,Routine,2025-09-03,Frado Khosla,Sensors,4789.74,2026-08-14,Iusto maxime voluptatum amet cupiditate provident quia nostrum consequuntur asperiores quo nam.
+9A748391,BIKE0090,2021-09-14,Routine,,Gopal Bawa,Battery Pack,4400.49,2022-03-13,Totam pariatur aspernatur in pariatur delectus fugit modi eos.
+287EE005,BIKE0090,2022-03-13,Routine,2021-09-14,Yauvani Dhar,Sensors,1289.59,2022-09-09,Vero cumque et reiciendis officiis neque explicabo.
+1DE56A69,BIKE0090,2022-09-09,Routine,2022-03-13,Dalbir Dutt,Sensors,4269.02,2023-03-08,Dignissimos cupiditate porro rerum placeat odit possimus a ab nemo.
+1B349C88,BIKE0090,2023-03-08,Routine,2022-09-09,Upadhriti Mangat,Sensors,2758.01,2023-09-04,Earum veritatis iure alias minus odit omnis quis doloribus recusandae corporis vel nulla.
+73582E7F,BIKE0090,2023-09-04,Routine,2023-03-08,Gaurangi Kala,Battery Pack,2359.42,2024-03-02,Quasi ipsa minima soluta tenetur quia ratione dignissimos voluptatum quidem.
+72E06E74,BIKE0090,2024-03-02,Routine,2023-09-04,Samuel Boase,Motor Assembly,4528.25,2024-08-29,Officiis illum dolor occaecati alias maxime iure minima tempore mollitia modi.
+4DD0945F,BIKE0090,2024-08-29,Routine,2024-03-02,Aarush Mohanty,Battery Pack,3275.65,2025-02-25,Impedit ducimus ad omnis aliquam numquam voluptate cupiditate.
+57E03D44,BIKE0090,2025-02-25,Routine,2024-08-29,Meghana Pillay,Motor Assembly,1681.7,2025-08-24,Veniam corrupti molestiae inventore maiores totam praesentium reprehenderit alias voluptatibus temporibus non.
+D0B206DA,BIKE0090,2025-08-24,Routine,2025-02-25,Advika Yadav,Battery Pack,3123.91,2026-02-20,Excepturi modi nulla maxime quod cum.
+F73D4295,BIKE0090,2026-02-20,Routine,2025-08-24,Upadhriti Sagar,Sensors,3196.7,2026-08-19,Magnam id unde ratione rerum maxime similique.
+A338481B,BIKE0091,2023-11-10,Routine,,Pratyush Krishnamurthy,Sensors,2115.47,2024-05-08,Pariatur dolores maiores distinctio quisquam necessitatibus labore itaque iure suscipit.
+6CDB9B83,BIKE0091,2024-05-08,Routine,2023-11-10,Varsha Dixit,Battery Pack,4818.32,2024-11-04,Expedita doloribus ex assumenda ducimus nam quos modi.
+88C8F780,BIKE0091,2024-11-04,Routine,2024-05-08,Balhaar Hayre,Sensors,2021.56,2025-05-03,Similique inventore a sint ut placeat iusto atque aperiam ipsum ea.
+4D06B7E4,BIKE0091,2025-05-03,Routine,2024-11-04,Mahika Kala,Wiring,2849.82,2025-10-30,Earum sunt voluptatum inventore inventore unde dolore optio blanditiis totam aspernatur.
+E5A707B7,BIKE0091,2025-10-30,Routine,2025-05-03,Aradhana Palla,Battery Pack,1109.12,2026-04-28,Similique ea ipsa adipisci corrupti placeat dolores voluptatum ducimus qui consequatur.
+ADFCBB67,BIKE0091,2026-04-28,Routine,2025-10-30,Lucky Shenoy,Wiring,2959.6,2026-10-25,Necessitatibus perspiciatis nemo molestiae dignissimos vero magni molestiae quaerat quasi molestias doloribus ipsum.
+C1C4FD65,BIKE0092,2025-06-01,Repair,,Shivansh Bhavsar,Wiring,5454.91,2025-11-28,Totam veritatis mollitia voluptatum sunt explicabo.
+FF7E66BB,BIKE0092,2025-06-24,Routine,2025-06-01,Udyati Mall,Wiring,2392.77,2025-12-21,A perspiciatis quod at soluta pariatur veniam suscipit veritatis voluptate magni inventore sequi.
+8E38C122,BIKE0092,2025-07-29,Repair,2025-06-24,Darsh Garde,Motor Assembly,2346.01,2026-01-25,Quibusdam fugit deserunt rerum et quas cum deleniti sint quo.
+8CE444A7,BIKE0092,2025-10-16,Repair,2025-07-29,Eta Prasad,Sensors,10369.08,2026-04-14,Dolores nemo cum nesciunt tenetur aperiam libero molestias sapiente minima natus ipsa.
+C6736AD2,BIKE0092,2025-12-21,Routine,2025-10-16,Eta Prabhu,Wiring,2709.2,2026-06-19,Quasi nemo quis occaecati dolorum cupiditate illum praesentium iure aliquid.
+86E21E56,BIKE0093,2023-01-13,Routine,,Lakshmi Varughese,None,2560.99,2023-07-12,Optio autem animi natus distinctio labore voluptate tenetur maxime delectus aliquam placeat amet.
+16C8532E,BIKE0093,2023-05-13,Repair,2023-01-13,Anika Hegde,Motor Assembly,949.04,2023-11-09,Illum animi officiis ut repellendus magnam iste in corrupti.
+90886EA4,BIKE0093,2023-07-12,Routine,2023-05-13,Maanas Choudhary,Battery Pack,1614.04,2024-01-08,Nemo id accusamus odit inventore esse.
+328BD96F,BIKE0093,2024-01-08,Routine,2023-07-12,Gagan Baria,Motor Assembly,1278.62,2024-07-06,Ut iusto a occaecati quos omnis animi a magni officiis fugiat quas voluptas.
+1E008874,BIKE0093,2024-05-23,Repair,2024-01-08,Krisha Ramaswamy,Battery Pack,5931.22,2024-11-19,Corporis voluptates rerum aliquid minima laudantium.
+CAF3CBB9,BIKE0093,2024-07-06,Routine,2024-05-23,Riya Bajaj,Motor Assembly,4011.36,2025-01-02,Accusantium voluptas deserunt veritatis nobis ducimus quis minima veniam quas iure quo at.
+1F22FCF5,BIKE0093,2025-01-02,Routine,2024-07-06,Jatin Tata,Motor Assembly,3800.17,2025-07-01,Quisquam saepe cum inventore quod et.
+0A72336F,BIKE0093,2025-07-01,Routine,2025-01-02,Rohan Gokhale,Battery Pack,1410.93,2025-12-28,Odit deleniti perspiciatis quisquam pariatur tempora nemo perferendis molestias ab nam qui dolores.
+7D5C350F,BIKE0093,2025-12-28,Routine,2025-07-01,Yoshita Apte,None,4133.24,2026-06-26,Veritatis omnis dolores nulla aperiam quidem veritatis quia aliquid illum.
+DC7D14D7,BIKE0094,2023-03-26,Routine,,Arya Bajwa,Wiring,4229.28,2023-09-22,Officia magnam ipsam voluptatibus quia ducimus quibusdam eum mollitia aspernatur minima dolorem.
+C0D7A0E6,BIKE0094,2023-09-22,Routine,2023-03-26,Vidhi Soman,Battery Pack,2395.22,2024-03-20,Placeat similique adipisci harum labore id accusamus sunt consequatur laudantium in.
+D072B39A,BIKE0094,2024-03-20,Routine,2023-09-22,Unnati Maharaj,Wiring,3274.31,2024-09-16,Voluptate veritatis officiis asperiores ipsa corrupti repellendus rerum perspiciatis enim animi.
+B7767DE2,BIKE0094,2024-09-16,Routine,2024-03-20,Gunbir Sengupta,Motor Assembly,2999.77,2025-03-15,Quia nemo facere amet voluptatem nulla sapiente ullam illo magnam nesciunt atque.
+90FC58BA,BIKE0094,2025-03-15,Routine,2024-09-16,Arin Nadig,Motor Assembly,4243.3,2025-09-11,Ducimus officia architecto blanditiis incidunt fugit.
+0F4BF26D,BIKE0094,2025-05-07,Repair,2025-03-15,Quincy Goyal,Battery Pack,3092.9,2025-11-03,Quo magnam quis dolore ut ea.
+2683D9ED,BIKE0094,2025-09-11,Routine,2025-05-07,Yashodhara Som,Sensors,1137.94,2026-03-10,Dicta ratione quod repudiandae nostrum ipsa iure dolorem.
+16C262EB,BIKE0094,2026-03-10,Routine,2025-09-11,Kai Pillay,None,2779.09,2026-09-06,Recusandae fugit unde sed omnis eum eveniet amet hic.
+893E8C4F,BIKE0095,2024-05-16,Routine,,Aarnav Chana,Motor Assembly,3509.88,2024-11-12,Iste sint blanditiis velit voluptatibus sequi quam sunt tempore magni.
+CEA6BD5E,BIKE0095,2024-11-12,Routine,2024-05-16,Lajita Rege,Sensors,4432.64,2025-05-11,Minus illum molestias vitae autem voluptatum nihil.
+9D1BA835,BIKE0095,2024-12-25,Repair,2024-11-12,Siya Bhagat,Motor Assembly,1279.66,2025-06-23,Eos neque sint eligendi officia quia nihil deserunt exercitationem.
+D66C72F4,BIKE0095,2025-01-20,Repair,2024-12-25,Ayushman Mohan,None,4161.51,2025-07-19,Tempora repudiandae voluptatibus magni tempore libero debitis sit quasi.
+82F37DE9,BIKE0095,2025-05-11,Routine,2025-01-20,Neelima Dora,Sensors,3518.84,2025-11-07,Beatae natus impedit sapiente ad repellendus id illum illum nobis quidem ullam.
+CB41086A,BIKE0095,2025-11-07,Routine,2025-05-11,Kashish Mallick,Sensors,2143.32,2026-05-06,Quam facere nostrum iste quam autem.
+0BE0531B,BIKE0095,2026-05-06,Routine,2025-11-07,Lakshmi Misra,Wiring,1544.66,2026-11-02,Quae ab consequatur aliquam nisi sint sequi beatae excepturi ipsam.
+03C54AFA,BIKE0096,2024-06-29,Routine,,Daksha Mangat,Motor Assembly,4788.3,2024-12-26,Exercitationem nesciunt iusto officiis exercitationem rem nobis nihil.
+4D41C6E8,BIKE0096,2024-08-25,Repair,2024-06-29,Indali Balasubramanian,Sensors,12829.37,2025-02-21,Doloribus veniam fugiat expedita eius velit ea hic.
+23243476,BIKE0096,2024-12-26,Routine,2024-08-25,Ronith Goyal,Sensors,3345.23,2025-06-24,Minus accusamus nulla fugiat quam quo totam mollitia officiis excepturi amet.
+475B25A7,BIKE0096,2025-06-24,Routine,2024-12-26,Hamsini Bala,Wiring,3172.24,2025-12-21,Libero dolor ad repellendus id nam ipsum.
+28246AF9,BIKE0096,2025-12-21,Routine,2025-06-24,Nitara Nigam,Wiring,3694.2,2026-06-19,Facere ipsa vel qui est autem placeat possimus.
+DC1533BC,BIKE0097,2026-01-06,Routine,,Thomas Madan,Wiring,1086.53,2026-07-05,Quis tempore corporis rem sequi voluptatibus aliquid hic fugiat debitis molestias soluta asperiores.
+49E1AC32,BIKE0098,2022-11-02,Routine,,Nimrat Kurian,Wiring,3284.16,2023-05-01,Libero recusandae placeat explicabo iste placeat molestias voluptatum sint.
+51E014CE,BIKE0098,2023-03-14,Repair,2022-11-02,Hema Basak,None,14949.66,2023-09-10,Nemo labore quos sint earum officiis voluptatum aliquid inventore rem.
+343A8540,BIKE0098,2023-05-01,Routine,2023-03-14,Neel Varghese,Wiring,2401.17,2023-10-28,Dicta harum aperiam quisquam dolorem esse dolor sapiente laborum accusantium magni quis.
+23162744,BIKE0098,2023-10-28,Routine,2023-05-01,Nimrat Dugar,Wiring,1504.5,2024-04-25,Rem suscipit quo voluptas nemo ipsam.
+B04AFAAE,BIKE0098,2024-04-25,Routine,2023-10-28,Dipta Batta,Sensors,4087.83,2024-10-22,Laboriosam dignissimos repellendus ipsa labore nam minima praesentium consequuntur cupiditate perspiciatis mollitia nesciunt.
+FBCE9E3E,BIKE0098,2024-05-28,Repair,2024-04-25,Hemang Garg,Motor Assembly,3097.59,2024-11-24,Similique consequatur omnis veniam laborum ab sit voluptates blanditiis qui delectus ducimus.
+E65CEFA1,BIKE0098,2024-10-22,Routine,2024-05-28,Charvi Prasad,Wiring,4787.46,2025-04-20,Ea non rerum sapiente libero eos maiores veniam vero repellendus.
+F4A09CE5,BIKE0098,2025-04-20,Routine,2024-10-22,Bimala Bansal,None,4838.96,2025-10-17,Facilis expedita odit aut rerum laboriosam voluptas pariatur.
+D087941F,BIKE0098,2025-07-02,Repair,2025-04-20,Ishaan Loyal,Motor Assembly,3785.69,2025-12-29,Quibusdam ducimus soluta esse natus quos odit cupiditate vero totam.
+99FAFE46,BIKE0098,2025-10-17,Routine,2025-07-02,Girindra Yohannan,Wiring,3926.56,2026-04-15,Optio cupiditate ipsa cumque iure explicabo aut laboriosam possimus.
+4CD7EA97,BIKE0098,2026-04-15,Routine,2025-10-17,Bhavika Sengupta,Wiring,2177.13,2026-10-12,Tenetur ducimus ea perferendis veritatis dicta voluptates a at quo sequi.
+1A89B242,BIKE0099,2024-09-19,Routine,,Dalaja Rajagopal,Battery Pack,3792.68,2025-03-18,Fugiat omnis quasi placeat alias illo incidunt dicta recusandae at.
+47B8FE14,BIKE0099,2024-10-28,Repair,2024-09-19,Manbir Chada,Motor Assembly,12539.55,2025-04-26,Temporibus aliquam rem magni nostrum fuga optio temporibus.
+D113EBA7,BIKE0099,2025-03-18,Routine,2024-10-28,Qarin Manne,Motor Assembly,1372.49,2025-09-14,Animi excepturi deserunt non debitis nihil vitae dolor.
+B0952B4D,BIKE0099,2025-05-03,Repair,2025-03-18,Zayan Kakar,Battery Pack,10230.99,2025-10-30,Praesentium numquam dolor nam explicabo atque labore laborum minima voluptatum.
+3CEF2028,BIKE0099,2025-08-19,Repair,2025-05-03,Adya Deshpande,Wiring,2351.25,2026-02-15,Asperiores voluptas at aut amet a ullam neque repellendus pariatur praesentium sapiente.
+63740E9B,BIKE0099,2025-09-14,Routine,2025-08-19,Devika Nath,Wiring,4019.05,2026-03-13,Pariatur dignissimos reiciendis sed quae omnis optio.
+6F64BF3F,BIKE0099,2026-03-13,Routine,2025-09-14,Eshana Sharma,Wiring,3166.04,2026-09-09,Error totam aperiam officiis ad atque reprehenderit atque facilis minus.
+CF40CA27,BIKE0100,2024-03-05,Routine,,Brijesh Bala,Battery Pack,4019.87,2024-09-01,Illo animi quae sequi ea aut consequatur nostrum voluptate modi vitae quae.
+6CE0BC6B,BIKE0100,2024-09-01,Routine,2024-03-05,Advik Bahri,None,2667.69,2025-02-28,Hic doloremque neque soluta ex iste rem maiores beatae neque consectetur explicabo dolorum.
+68715E52,BIKE0100,2025-02-28,Routine,2024-09-01,Ojas Nayar,None,2316.03,2025-08-27,Expedita soluta repellendus aut quia quibusdam quibusdam nisi soluta autem distinctio.
+54E318B0,BIKE0100,2025-08-27,Routine,2025-02-28,Triveni Pal,Sensors,2455.59,2026-02-23,Ex possimus reiciendis deserunt illum assumenda occaecati voluptates a asperiores enim.
+89BBB3B2,BIKE0100,2026-02-23,Routine,2025-08-27,Wazir Sood,Battery Pack,1309.52,2026-08-22,Blanditiis expedita expedita labore ducimus placeat molestias.
